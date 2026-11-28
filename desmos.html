@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Session 1 Guide – Maria Fiani</title><style>
+:root{--sky:#87CEEB;--sl:#eaf6fc;--sd:#2f8fc4;--deep:#174f70;--muted:#5d6b75;--line:#d6e2e9;--green:#1e8e3e;--gbg:#e7f5ec;--red:#c5221f;--rbg:#fdecea;--amber:#a85d00;--abg:#fff4e0}
+*{box-sizing:border-box}body{margin:0;background:#f4fafd;font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:#1b2730;line-height:1.55;font-size:16px}
+.wrap{max-width:960px;margin:0 auto;padding:24px 18px 60px}
+.hero{background:linear-gradient(135deg,#1d6a96,#3fa3d6);color:#fff;border-radius:20px;padding:28px 30px}
+.hero .b{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;opacity:.9}.hero h1{margin:8px 0 6px;font-size:32px;line-height:1.15}.hero p{margin:0;opacity:.95}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}nav a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--deep);text-decoration:none;font-weight:600;font-size:14px}
+h2{color:var(--deep);font-size:23px;margin:34px 0 12px;padding-bottom:6px;border-bottom:3px solid var(--sky)}
+h4{margin:0 0 4px;color:var(--deep);font-size:17px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:15px}th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--sl);color:var(--deep)}
+td.t{font-weight:800;color:var(--sd);white-space:nowrap}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dm{background:#fff;border:1px solid var(--line);border-left:4px solid var(--sd);border-radius:0 12px 12px 0;padding:12px 14px}.dm p{margin:4px 0}
+code{background:var(--sl);padding:1px 6px;border-radius:5px;font-size:14px;color:var(--deep)}
+.sm{font-size:14px;color:var(--muted)}
+.say{background:var(--sl);border-radius:10px;padding:10px 14px;margin:8px 0;font-style:italic}.say b{font-style:normal;color:var(--deep)}
+ul.c li,ol li{margin:4px 0}
+.mk,.pq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.mk-h,.pq-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.qn{background:#1b2730;color:#fff;font-weight:800;font-size:13px;padding:2px 9px;border-radius:6px}.dom{font-size:14px;color:var(--muted)}
+.pri{margin-left:auto;background:var(--rbg);color:var(--red);font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px}
+.hw{margin-left:auto;background:var(--sl);color:var(--deep);font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px}
+.ansk{margin-left:auto;background:var(--gbg);color:var(--green);font-weight:800;font-size:13px;padding:2px 10px;border-radius:999px}
+.stem{margin:4px 0 8px;font-weight:600}
+.ans{display:flex;gap:8px;margin-bottom:8px}.ans div{flex:1;border-radius:8px;padding:6px 10px;font-size:15px}.ans .y{background:var(--rbg)}.ans .c{background:var(--gbg)}
+.ans small{display:block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}.ans .y small{color:var(--red)}.ans .c small{color:var(--green)}
+details.sol{border:1px dashed #9fcbe3;border-radius:10px;padding:8px 12px;margin:8px 0}details.sol summary{cursor:pointer;font-weight:700;color:var(--sd)}details.sol ol{margin:8px 0 4px;padding-left:22px}
+.ds{background:var(--sl);border-radius:8px;padding:7px 11px;font-size:15px;margin-top:6px}
+.tip{background:var(--abg);border-left:4px solid #e3a43c;border-radius:0 8px 8px 0;padding:7px 12px;font-size:15px;margin-top:6px}
+.cheat{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cheat .card h4{border-bottom:2px solid var(--sky);padding-bottom:4px;margin-bottom:6px}.cheat ul{margin:0;padding-left:18px;font-size:15px}
+.prompt{background:#1b2730;color:#e8f4fb;border-radius:10px;padding:10px 14px;font-family:Consolas,Menlo,monospace;font-size:14px;margin:6px 0}
+.btn{display:inline-block;margin:6px 6px 0 0;background:var(--sd);color:#fff;border:none;border-radius:8px;padding:7px 14px;font-weight:700;cursor:pointer;font-size:14px}
+.foot{margin-top:30px;text-align:center;color:var(--muted);font-size:14px}
+@media(max-width:720px){.grid,.cheat{grid-template-columns:1fr}.hero h1{font-size:26px}}
+@media print{nav,.btn{display:none}details{display:block}details>*{display:block}body{background:#fff}.mk,.pq,.card{break-inside:avoid}}
+</style></head><body><div class="wrap">
+<div class="hero"><div class="b">Amro Academy · Tutor Guide</div><h1>Session 1: Test Tools, Strategy &amp; Diagnostic Review</h1><p>Student: Maria Fiani · Target: December 5 SAT · Diagnostic estimate 1200 (R&amp;W 650 · Math 550)</p></div>
+<nav><a href="#flow">Session flow</a><a href="#bluebook">Bluebook</a><a href="#desmos">Desmos</a><a href="#ai">AI</a><a href="#cheat">Cheat sheet</a><a href="#corr">Diagnostic corrections</a><a href="#practice">Practice set</a><a href="#hw">Homework</a></nav>
+<button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=true)">Open all solutions</button><button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=false)">Close all</button>
+
+<h2 id="flow">1. Session flow (60 minutes)</h2>
+<table><tr><th>Time</th><th>Part</th><th>What to do</th></tr>
+<tr><td class="t">0–5</td><td><b>Goals</b></td><td>Show her the 3 diagnostic findings: rushed English Module 1, Math Module 2 timing, final-step errors. Tell her: “Most of your lost points are habits, not knowledge.”</td></tr>
+<tr><td class="t">5–15</td><td><b>Bluebook</b></td><td>Tour the tools and pacing checkpoints (section 2).</td></tr>
+<tr><td class="t">15–30</td><td><b>Desmos</b></td><td>Teach the 8 moves using her own mistakes, then she solves practice Q1, Q3 and Q5 live (section 3).</td></tr>
+<tr><td class="t">30–35</td><td><b>AI</b></td><td>Show 3 prompts and the rules (section 4).</td></tr>
+<tr><td class="t">35–40</td><td><b>Cheat sheet</b></td><td>Go through the content; she copies it by hand at home (section 5).</td></tr>
+<tr><td class="t">40–57</td><td><b>Corrections</b></td><td>Do the questions marked “Do in class” (section 6). She explains her thinking first, then you correct it.</td></tr>
+<tr><td class="t">57–60</td><td><b>Homework</b></td><td>Assign the practice set, cheat sheet and error log (section 8).</td></tr></table>
+
+<h2 id="bluebook">2. Bluebook mastery</h2>
+<div class="grid">
+<div class="card"><h4>Tools to show her</h4><ul class="c">
+<li><b>Mark for Review</b> (flag): flag any question taking more than 2 minutes.</li>
+<li><b>Answer eliminator</b> (ABC with a line): cross out wrong choices.</li>
+<li><b>Annotate / highlight</b> in English passages.</li>
+<li><b>Question navigator</b> at the bottom: jump to flagged questions.</li>
+<li><b>Reference sheet</b> and built-in <b>Desmos</b> in Math.</li>
+<li><b>Timer</b>: can be hidden, but shows a warning at 5 minutes.</li></ul></div>
+<div class="card"><h4>Rules of the test</h4><ul class="c">
+<li>She can move freely <b>within</b> a module, but can't return to it after it ends.</li>
+<li>Module 1 decides if Module 2 is harder; the harder module is needed for 1400+.</li>
+<li>No penalty for wrong answers: <b>never leave a blank</b>.</li>
+<li>10-minute break between English and Math.</li>
+<li>Official full practice tests are in Bluebook: use one for the final week.</li></ul></div></div>
+<div class="card"><h4>Pacing checkpoints (write these on her cheat sheet)</h4>
+<table><tr><th>Module</th><th>Time per question</th><th>Checkpoint</th></tr>
+<tr><td>English (27 questions, 32 min)</td><td>≈70 seconds</td><td>Question 14 at about 16 minutes left</td></tr>
+<tr><td>Math (22 questions, 35 min)</td><td>≈95 seconds</td><td>Question 11 at about 17 minutes left</td></tr></table>
+<div class="say"><b>Say to her:</b> “In your diagnostic you finished English Module 1 in 3 minutes. You had 16. Using that time is the easiest way to gain points.”</div>
+<p><b>The 2-pass method:</b> first pass, answer everything she can and flag the hard ones. Second pass, return to flagged questions. Last 1 minute, fill every blank with a guess.</p></div>
+
+<h2 id="desmos">3. Desmos power moves</h2>
+<div class="grid"><div class="dm"><h4>1. Solve any equation by intersection</h4><p>Type each side as its own line: <code>y = 3(x−4)+2x</code> and <code>y = 2x+9</code>. Click the intersection point: x = 7.</p><p class=sm>Fastest for linear, quadratic, radical and exponential equations.</p></div><div class="dm"><h4>2. Systems of equations</h4><p>Type both equations exactly as given, e.g. <code>2x+3y=12</code> and <code>x−y=1</code>. Click the intersection: (3, 2). Then answer what is asked (x + y = 5).</p><p class=sm>Her diagnostic mistake M1 Q5: Desmos gives x and y, but the question may ask for something else.</p></div><div class="dm"><h4>3. Unknown constants: use sliders</h4><p>Type <code>y = x^2 − 8x + k</code>. Desmos offers a slider for k. Move it until the condition is met (minimum at y = 3 → k = 19).</p><p class=sm>Works for “for what value of k…” questions: no solution, one solution, tangent, minimum value.</p></div><div class="dm"><h4>4. Vertex, minimum and maximum</h4><p>Graph the function and click the lowest or highest point: Desmos shows its coordinates.</p></div><div class="dm"><h4>5. Number of solutions</h4><p>Graph the equation as <code>y = …</code> and count the x-intercepts (or the intersections of two graphs).</p><p class=sm>Faster than the discriminant when the numbers are messy.</p></div><div class="dm"><h4>6. Check equivalent expressions</h4><p>Graph the original and a choice. If the graphs overlap exactly, they are equivalent.</p><p class=sm>Her diagnostic mistake M2 Q5: graph 500(1.21)^x and 500(1.1)^(2x).</p></div><div class="dm"><h4>7. Degrees mode for trigonometry</h4><p>Click the wrench icon → choose <b>Degrees</b>. Desmos uses radians by default.</p><p class=sm>Forgetting this gives wrong trig answers.</p></div><div class="dm"><h4>8. Calculator and tables</h4><p>Use Desmos as a calculator (<code>80*1.15*0.85</code>). For data, add a table and type <code>y1 ~ mx1 + b</code> to get the line of best fit.</p></div></div>
+<div class="say"><b>Live exercise:</b> she solves practice set Q1 (intersection), Q3 (minimum) and Q5 (slider) in Desmos while you watch.</div>
+
+<h2 id="ai">4. Studying smarter with AI</h2>
+<div class="card"><p><b>The rule:</b> AI is a coach after she tries, never a shortcut before. She solves first, then uses AI to understand mistakes and get more practice.</p>
+<h4>Prompts to give her</h4>
+<div class="prompt">I got this SAT question wrong. My answer was [X], the correct answer is [Y]. Explain step by step why my answer is wrong and how to get the correct one. [paste question]</div>
+<div class="prompt">Give me 5 SAT-style questions like this one, at the same difficulty. Don't show the answers until I reply with mine.</div>
+<div class="prompt">Quiz me on SAT punctuation rules (semicolon, colon, comma) one question at a time.</div>
+<h4 style="margin-top:10px">Warnings</h4><ul class="c"><li>AI can make math mistakes: check every answer in Desmos.</li><li>Use it for explanations and practice only, never during a timed practice test.</li></ul></div>
+
+<h2 id="cheat">5. Her SAT cheat sheet (she writes it by hand)</h2>
+<div class="cheat">
+<div class="card"><h4>Algebra</h4><ul><li>Slope = (y₂ − y₁)/(x₂ − x₁); y = mx + b</li><li>Parallel: same slope. Perpendicular: m₁ × m₂ = −1 (flip and change the sign)</li><li>No solution: same slope, different intercept</li><li>Infinitely many solutions: the same line</li></ul></div>
+<div class="card"><h4>Advanced Math</h4><ul><li>Vertex: x = −b/(2a), then substitute</li><li>Discriminant b² − 4ac: &gt; 0 two solutions, = 0 one, &lt; 0 none</li><li>Sum of roots = −b/a; product = c/a</li><li>Exponential: a(1 + r)<sup>t</sup> growth, a(1 − r)<sup>t</sup> decay</li><li>Per half-year → exponent 2t; per month → 12t</li></ul></div>
+<div class="card"><h4>Data</h4><ul><li>% changes: multiply (1.15 × 0.85), never add</li><li>Margin of error → about the whole population, “plausible”</li><li>Probability “given that” → the denominator is that group only</li><li>Mean is affected by outliers; median isn't</li></ul></div>
+<div class="card"><h4>Geometry &amp; Trig</h4><ul><li>Cone and pyramid: V = ⅓ × base × height</li><li>sin(x°) = cos(90° − x°)</li><li>SOH-CAH-TOA; 30-60-90: x, x√3, 2x; 45-45-90: x, x, x√2</li><li>Circle: (x − h)² + (y − k)² = r² (complete the square)</li><li>Arc = (θ/360) × 2πr; radians: θ × r</li></ul></div>
+<div class="card"><h4>English rules</h4><ul><li>Complete + complete → . or ; or “, and/but/so”</li><li>Colon: complete sentence before, then an explanation</li><li>Pairs: two commas or two dashes, never mixed</li><li>No comma between subject and verb</li></ul></div>
+<div class="card"><h4>Habits</h4><ul><li>Circle what the question asks (x + y? weaken?)</li><li>Predict before reading the choices</li><li>2-minute rule: flag and move on</li><li>Never leave a blank</li></ul></div></div>
+
+<h2 id="corr">6. Diagnostic corrections (17 mistakes)</h2>
+<p class="sm">“Do in class” = most valuable; review the rest together if time allows, or she corrects them at home in her error log.</p>
+<h3 style="color:var(--deep)">Math (10)</h3><div class="mk"><div class="mk-h"><span class="qn">Math M1 · Q5</span><span class="dom">Algebra · Systems</span><span class="pri">Do in class</span></div>
+<p class="stem">2x + 3y = 12 and x − y = 1. What is <b>x + y</b>?</p><div class="ans"><div class="y"><small>Her answer</small>2</div><div class="c"><small>Correct</small>5</div></div>
+<p><b>Why she got it wrong:</b> She found y = 2 and stopped. The question asked for x + y.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>From the second equation: x = y + 1.</li><li>Substitute: 2(y + 1) + 3y = 12 → 5y + 2 = 12 → y = 2.</li><li>x = 2 + 1 = 3.</li><li>x + y = 3 + 2 = <b>5</b>.</li><li>Desmos check: graph both lines; the intersection is (3, 2).</li></ol></details>
+<div class="tip"><b>Rule:</b> Circle the last words of the question before solving, and check them before entering the answer.</div></div><div class="mk"><div class="mk-h"><span class="qn">Math M1 · Q2</span><span class="dom">Data · Percentages</span><span class="hw">Homework review</span></div>
+<p class="stem">$80 jacket, increased by 15%, then decreased by 15%. Final price?</p><div class="ans"><div class="y"><small>Her answer</small>62</div><div class="c"><small>Correct</small>78.2</div></div>
+<p><b>Why she got it wrong:</b> Percent changes were not applied one after the other to the new price.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>Increase: 80 × 1.15 = 92.</li><li>Decrease the <b>new</b> price: 92 × 0.85 = 78.2.</li><li>One line: 80 × 1.15 × 0.85 = <b>78.2</b>.</li><li>Note: +15% then −15% does not return to 80.</li></ol></details>
+<div class="tip"><b>Rule:</b> Turn each change into a multiplier (+15% → 1.15, −15% → 0.85) and multiply in order.</div></div><div class="mk"><div class="mk-h"><span class="qn">Math M2 · Q1</span><span class="dom">Algebra · Perpendicular lines</span><span class="pri">Do in class</span></div>
+<p class="stem">Line k passes through (2, 5) and (6, −3). Line j ⟂ k through (0, 4). Equation of j?</p><div class="ans"><div class="y"><small>Her answer</small>y = 2x + 4</div><div class="c"><small>Correct</small>y = ½x + 4</div></div>
+<p><b>Why she got it wrong:</b> She changed the sign of the slope but didn't take the reciprocal.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>Slope of k = (−3 − 5) / (6 − 2) = −8/4 = −2.</li><li>Perpendicular slope = negative reciprocal: −1/(−2) = <b>½</b>.</li><li>y-intercept is 4 (passes through (0, 4)).</li><li>Line j: y = ½x + 4.</li><li>Check: (−2) × (½) = −1 ✓.</li></ol></details>
+<div class="tip"><b>Rule:</b> Perpendicular: flip the fraction AND change the sign. The two slopes multiply to −1.</div></div><div class="mk"><div class="mk-h"><span class="qn">Math M2 · Q2</span><span class="dom">Advanced Math · Vertex</span><span class="pri">Do in class</span></div>
+<p class="stem">f(x) = x² − 8x + k has minimum value 3. Find k.</p><div class="ans"><div class="y"><small>Her answer</small>blank</div><div class="c"><small>Correct</small>19</div></div>
+<p><b>Why she got it wrong:</b> Left blank: time ran out in Module 2.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>Minimum is at the vertex: x = −b/(2a) = 8/2 = 4.</li><li>f(4) = 16 − 32 + k = k − 16.</li><li>Set equal to the minimum: k − 16 = 3 → k = <b>19</b>.</li><li>Desmos: graph y = x² − 8x + k with a slider, and move k until the lowest point is at y = 3.</li></ol></details>
+<div class="tip"><b>Rule:</b> Minimum or maximum value → vertex. x = −b/(2a), then substitute.</div></div><div class="mk"><div class="mk-h"><span class="qn">Math M2 · Q4</span><span class="dom">Algebra · No solution</span><span class="pri">Do in class</span></div>
+<p class="stem">3x − ky = 7 and 6x + 4y = 5. For what k is there no solution?</p><div class="ans"><div class="y"><small>Her answer</small>blank</div><div class="c"><small>Correct</small>−2</div></div>
+<p><b>Why she got it wrong:</b> Left blank. The rule for “no solution” was not ready.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>No solution = parallel lines = coefficients proportional, constants not.</li><li>Second equation is the first × 2 on the x-term: 6 = 2 × 3.</li><li>So 4 = 2 × (−k) → k = <b>−2</b>.</li><li>Check constants: 2 × 7 = 14 ≠ 5 ✓ (different lines, so no solution).</li><li>Desmos: graph both with a slider for k; at k = −2 the lines are parallel.</li></ol></details>
+<div class="tip"><b>Rule:</b> No solution: same slope, different intercept. Infinitely many: the same line.</div></div><div class="mk"><div class="mk-h"><span class="qn">Math M2 · Q5</span><span class="dom">Advanced Math · Exponential forms</span><span class="hw">Homework review</span></div>
+<p class="stem">f(t) = 500(1.21)<sup>t</sup>. Which form shows +10% every half-year?</p><div class="ans"><div class="y"><small>Her answer</small>500(1.1)<sup>t/2</sup></div><div class="c"><small>Correct</small>500(1.1)<sup>2t</sup></div></div>
+<p><b>Why she got it wrong:</b> The exponent should count half-years: there are 2 in each year, so 2t.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>1.1² = 1.21, so (1.1)<sup>2t</sup> = (1.21)<sup>t</sup>.</li><li>The base 1.1 means +10% per period, and 2t periods = half-years.</li><li>Answer: 500(1.1)<sup>2t</sup>.</li><li>Desmos: graph y = 500(1.21)^x and each choice; the one that overlaps exactly is correct.</li></ol></details>
+<div class="tip"><b>Rule:</b> Equivalent forms: test t = 1 or graph both; the correct one matches exactly.</div></div><div class="mk"><div class="mk-h"><span class="qn">Math M2 · Q6</span><span class="dom">Geometry · Volume</span><span class="pri">Do in class</span></div>
+<p class="stem">Cylinder r = 3, h = 8. Cone with the same radius and same volume. Cone's height?</p><div class="ans"><div class="y"><small>Her answer</small>8</div><div class="c"><small>Correct</small>24</div></div>
+<p><b>Why she got it wrong:</b> She forgot the ⅓ in the cone formula.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>Cylinder: V = πr²h = π·9·8 = 72π.</li><li>Cone: V = ⅓πr²h = ⅓·π·9·h = 3πh.</li><li>3πh = 72π → h = <b>24</b>.</li><li>Shortcut: a cone needs 3× the height of a cylinder with the same base to hold the same volume.</li></ol></details>
+<div class="tip"><b>Rule:</b> Cone and pyramid volume = ⅓ × base area × height (on the Reference sheet).</div></div><div class="mk"><div class="mk-h"><span class="qn">Math M2 · Q8</span><span class="dom">Data · Margin of error</span><span class="hw">Homework review</span></div>
+<p class="stem">Sample of 400 residents: 62% support, margin of error 4%. Best conclusion?</p><div class="ans"><div class="y"><small>Her answer</small>about the 400 surveyed</div><div class="c"><small>Correct</small>plausible for all residents</div></div>
+<p><b>Why she got it wrong:</b> The 400 surveyed are known exactly (62%). The margin of error is about the whole population.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>62% − 4% = 58%, 62% + 4% = 66%.</li><li>This range is an estimate for <b>all residents</b>.</li><li>Correct wording: “plausible that between 58% and 66% of all residents support it.”</li></ol></details>
+<div class="tip"><b>Rule:</b> Margin of error = population, never the sample. Look for “plausible,” not “exactly.”</div></div><div class="mk"><div class="mk-h"><span class="qn">Math M2 · Q9</span><span class="dom">Algebra · Linear model</span><span class="pri">Do in class</span></div>
+<p class="stem">Tank: 240 L, after 15 min it has 165 L (constant rate). Minutes after start until empty?</p><div class="ans"><div class="y"><small>Her answer</small>33</div><div class="c"><small>Correct</small>48</div></div>
+<p><b>Why she got it wrong:</b> 33 is the time still needed. She forgot the 15 minutes already passed.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>Rate = (240 − 165) / 15 = 75 / 15 = 5 L per minute.</li><li>Total time from the start = 240 / 5 = <b>48</b> minutes.</li><li>Check: 15 + 165/5 = 15 + 33 = 48 ✓.</li></ol></details>
+<div class="tip"><b>Rule:</b> Ask: counted from when? “After draining starts” = from minute 0.</div></div><div class="mk"><div class="mk-h"><span class="qn">Math M2 · Q11</span><span class="dom">Trigonometry · Complementary angles</span><span class="pri">Do in class</span></div>
+<p class="stem">sin(x°) = cos((2x − 30)°), both acute. Find x.</p><div class="ans"><div class="y"><small>Her answer</small>60</div><div class="c"><small>Correct</small>40</div></div>
+<p><b>Why she got it wrong:</b> She used 180° (supplementary) instead of 90° (complementary).</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>sin A = cos B when A + B = 90°.</li><li>x + (2x − 30) = 90.</li><li>3x − 30 = 90 → 3x = 120 → x = <b>40</b>.</li><li>Check: sin 40° = cos 50° ✓.</li></ol></details>
+<div class="tip"><b>Rule:</b> sin(x°) = cos(90° − x°). The “co” in cosine means complementary (90°).</div></div>
+<h3 style="color:var(--deep)">Reading &amp; Writing (7)</h3><div class="mk"><div class="mk-h"><span class="qn">R&amp;W M1 · Q2</span><span class="dom">Words in context</span><span class="hw">Homework review</span></div>
+<p class="stem">“The report was remarkably ___: in only four pages, it summarized two years of research…”</p><div class="ans"><div class="y"><small>Her answer</small>speculative</div><div class="c"><small>Correct</small>concise</div></div>
+<p><b>Why she got it wrong:</b> Rushed (about 15 seconds). She didn't use the clue after the colon.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>The clue is after the colon: only four pages, a single sentence.</li><li>Predict: “short but complete.”</li><li>Match: <b>concise</b>.</li></ol></details>
+<div class="tip"><b>Rule:</b> Find the clue, predict your own word, then match.</div></div><div class="mk"><div class="mk-h"><span class="qn">R&amp;W M1 · Q7</span><span class="dom">Inferences</span><span class="hw">Homework review</span></div>
+<p class="stem">Coral near an acidic vent grows slowly; oceans are becoming more acidic. So…</p><div class="ans"><div class="y"><small>Her answer</small>vents cause ocean acidity</div><div class="c"><small>Correct</small>coral may grow slowly in more places</div></div>
+<p><b>Why she got it wrong:</b> Picked a choice that reuses passage words but adds a new claim.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>Fact 1: acidic water → slower growth.</li><li>Fact 2: oceans → more acidic.</li><li>Combine: the coral will likely grow more slowly in more places.</li></ol></details>
+<div class="tip"><b>Rule:</b> The answer must follow from the passage. No new claims.</div></div><div class="mk"><div class="mk-h"><span class="qn">R&amp;W M1 · Q8</span><span class="dom">Boundaries</span><span class="pri">Do in class</span></div>
+<p class="stem">“…one of his dishes of bacterial ___ in the area surrounding the mold, the bacteria had died.”</p><div class="ans"><div class="y"><small>Her answer</small>no punctuation</div><div class="c"><small>Correct</small>cultures;</div></div>
+<p><b>Why she got it wrong:</b> Two complete sentences with nothing between them = run-on.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>Before the blank: complete sentence ✓.</li><li>After the blank: complete sentence ✓.</li><li>Two complete sentences → period or semicolon → <b>cultures;</b></li></ol></details>
+<div class="tip"><b>Rule:</b> Complete + complete → . or ; or “, and”.</div></div><div class="mk"><div class="mk-h"><span class="qn">R&amp;W M1 · Q12</span><span class="dom">Rhetorical synthesis</span><span class="hw">Homework review</span></div>
+<p class="stem">Goal: emphasize the <b>scale</b> of the Green Belt Movement's work.</p><div class="ans"><div class="y"><small>Her answer</small>founded 1977, Nobel 2004</div><div class="c"><small>Correct</small>planted more than 30 million trees</div></div>
+<p><b>Why she got it wrong:</b> Chose a true sentence that ignores the goal.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>Read only the goal: scale = how big.</li><li>Only “more than 30 million trees” shows size.</li></ol></details>
+<div class="tip"><b>Rule:</b> Read the goal first. The answer does exactly that goal.</div></div><div class="mk"><div class="mk-h"><span class="qn">R&amp;W M2 · Q2</span><span class="dom">Words in context</span><span class="hw">Homework review</span></div>
+<p class="stem">Critics dismissed his works as merely ___ of his teacher's style, <b>but</b> scholarship showed new ideas.</p><div class="ans"><div class="y"><small>Her answer</small>independent</div><div class="c"><small>Correct</small>derivative</div></div>
+<p><b>Why she got it wrong:</b> Missed the contrast signaled by “but.”</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>“But” → the critics were wrong.</li><li>Scholarship says original, so critics said copied.</li><li>Match: <b>derivative</b> (copied).</li></ol></details>
+<div class="tip"><b>Rule:</b> “But / although / however” → the two parts point in opposite directions.</div></div><div class="mk"><div class="mk-h"><span class="qn">R&amp;W M2 · Q6</span><span class="dom">Command of evidence</span><span class="pri">Do in class</span></div>
+<p class="stem">Which finding would <b>weaken</b> the hypothesis that explaining aloud improves memory?</p><div class="ans"><div class="y"><small>Her answer</small>explainers recalled MORE</div><div class="c"><small>Correct</small>explainers recalled NO MORE</div></div>
+<p><b>Why she got it wrong:</b> She chose the finding that supports it. Misread “weaken.”</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>Hypothesis: explaining > rereading.</li><li>Weaken = show explaining is not better.</li><li>Answer: explainers recalled no more than rereaders.</li></ol></details>
+<div class="tip"><b>Rule:</b> Circle support / weaken / illustrate before reading the choices.</div></div><div class="mk"><div class="mk-h"><span class="qn">R&amp;W M2 · Q9</span><span class="dom">Boundaries</span><span class="pri">Do in class</span></div>
+<p class="stem">“…an extremely rare ___ a 2,000-year-old bronze mirror…”</p><div class="ans"><div class="y"><small>Her answer</small>object;</div><div class="c"><small>Correct</small>object:</div></div>
+<p><b>Why she got it wrong:</b> A semicolon needs a complete sentence on both sides. The second part isn't one.</p>
+<details class="sol"><summary>Step-by-step solution</summary><ol><li>Before: complete sentence ✓.</li><li>After: “a 2,000-year-old bronze mirror…” is not a complete sentence.</li><li>It explains what the object is → colon → <b>object:</b></li></ol></details>
+<div class="tip"><b>Rule:</b> ; = complete on both sides. : = complete before, then an explanation.</div></div>
+
+<h2 id="practice">7. Desmos practice set (10 questions) with solutions</h2>
+<p class="sm">Q1, Q3 and Q5 live in the session; the rest as homework. Each solution shows the algebra method and the Desmos method.</p>
+<div class="pq"><div class="pq-h"><span class="qn">Q1</span><span class="ansk">Answer: 3</span></div><p class="stem">Solve: 4(x + 3) − 7 = 2x + 11</p><details class="sol"><summary>Step-by-step solution</summary><ol><li>Expand: 4x + 12 − 7 = 2x + 11 → 4x + 5 = 2x + 11.</li><li>Subtract 2x and 5: 2x = 6 → x = <b>3</b>.</li></ol><div class="ds"><b>In Desmos:</b> Graph y = 4(x+3)−7 and y = 2x+11; intersection at x = 3.</div></details></div><div class="pq"><div class="pq-h"><span class="qn">Q2</span><span class="ansk">Answer: 6</span></div><p class="stem">3x + 2y = 16 and x − 2y = 0. What is the value of 2x − y?</p><details class="sol"><summary>Step-by-step solution</summary><ol><li>From the second equation: x = 2y.</li><li>Substitute: 6y + 2y = 16 → y = 2, so x = 4.</li><li>2x − y = 8 − 2 = <b>6</b> (answer what is asked!).</li></ol><div class="ds"><b>In Desmos:</b> Graph both lines; intersection (4, 2). Then compute 2x − y.</div></details></div><div class="pq"><div class="pq-h"><span class="qn">Q3</span><span class="ansk">Answer: 5</span></div><p class="stem">What is the minimum value of f(x) = 2x² − 12x + 23?</p><details class="sol"><summary>Step-by-step solution</summary><ol><li>Vertex: x = −b/(2a) = 12/4 = 3.</li><li>f(3) = 18 − 36 + 23 = <b>5</b>.</li></ol><div class="ds"><b>In Desmos:</b> Graph and click the lowest point: (3, 5). The minimum value is the y-coordinate.</div></details></div><div class="pq"><div class="pq-h"><span class="qn">Q4</span><span class="ansk">Answer: 0</span></div><p class="stem">How many real solutions does x² − 6x + 10 = 0 have?</p><details class="sol"><summary>Step-by-step solution</summary><ol><li>Discriminant: b² − 4ac = 36 − 40 = −4.</li><li>Negative → <b>no real solutions</b>.</li></ol><div class="ds"><b>In Desmos:</b> Graph y = x² − 6x + 10: it never touches the x-axis.</div></details></div><div class="pq"><div class="pq-h"><span class="qn">Q5</span><span class="ansk">Answer: 6</span></div><p class="stem">2x + 5y = 8 and kx + 15y = 20. For what value of k does the system have no solution?</p><details class="sol"><summary>Step-by-step solution</summary><ol><li>No solution → the lines are parallel → coefficients proportional.</li><li>15 = 3 × 5, so k = 3 × 2 = <b>6</b>.</li><li>Check constants: 3 × 8 = 24 ≠ 20 ✓ (not the same line).</li></ol><div class="ds"><b>In Desmos:</b> Use a slider for k; at k = 6 the lines are parallel and never meet.</div></details></div><div class="pq"><div class="pq-h"><span class="qn">Q6</span><span class="ansk">Answer: 12x</span></div><p class="stem">Which expression is equivalent to (x + 3)² − (x − 3)²?</p><details class="sol"><summary>Step-by-step solution</summary><ol><li>(x² + 6x + 9) − (x² − 6x + 9).</li><li>= x² + 6x + 9 − x² + 6x − 9 = <b>12x</b>.</li></ol><div class="ds"><b>In Desmos:</b> Graph y = (x+3)² − (x−3)² and y = 12x: they overlap.</div></details></div><div class="pq"><div class="pq-h"><span class="qn">Q7</span><span class="ansk">Answer: 9</span></div><p class="stem">Solve: √(x + 7) = x − 5</p><details class="sol"><summary>Step-by-step solution</summary><ol><li>Square both sides: x + 7 = x² − 10x + 25.</li><li>x² − 11x + 18 = 0 → (x − 9)(x − 2) = 0 → x = 9 or x = 2.</li><li>Check x = 2: √9 = 3 but 2 − 5 = −3 ✗ (extraneous).</li><li>Answer: x = <b>9</b> only.</li></ol><div class="ds"><b>In Desmos:</b> Graph both sides: only one intersection, at x = 9. Desmos avoids extraneous solutions automatically.</div></details></div><div class="pq"><div class="pq-h"><span class="qn">Q8</span><span class="ansk">Answer: ≈17%</span></div><p class="stem">f(t) = 200(1.04)<sup>4t</sup>, where t is in years. By about what percent does f increase each year?</p><details class="sol"><summary>Step-by-step solution</summary><ol><li>(1.04)<sup>4t</sup> = ((1.04)⁴)<sup>t</sup>.</li><li>1.04⁴ ≈ 1.1699.</li><li>Growth factor 1.17 per year → about <b>17%</b>.</li></ol><div class="ds"><b>In Desmos:</b> Type 1.04^4 in Desmos: 1.16986.</div></details></div><div class="pq"><div class="pq-h"><span class="qn">Q9</span><span class="ansk">Answer: 5</span></div><p class="stem">What is the radius of the circle x² + y² + 6x − 8y = 0?</p><details class="sol"><summary>Step-by-step solution</summary><ol><li>Complete the square: (x² + 6x + 9) + (y² − 8y + 16) = 0 + 9 + 16.</li><li>(x + 3)² + (y − 4)² = 25.</li><li>Radius = √25 = <b>5</b>, center (−3, 4).</li></ol><div class="ds"><b>In Desmos:</b> Graph the equation; read the center and how far the circle reaches.</div></details></div><div class="pq"><div class="pq-h"><span class="qn">Q10</span><span class="ansk">Answer: 65</span></div><p class="stem">For acute angle x, sin(x°) = cos(25°). What is x?</p><details class="sol"><summary>Step-by-step solution</summary><ol><li>sin(x°) = cos(90° − x°).</li><li>So 90 − x = 25 → x = <b>65</b>.</li></ol><div class="ds"><b>In Desmos:</b> Degrees mode! Graph y = sin(x) and y = cos(25); intersection at x = 65.</div></details></div>
+
+<h2 id="hw">8. Homework (send her this)</h2>
+<div class="card"><ol><li>Correct all 17 diagnostic mistakes in your error log: why it happened and the correct method.</li><li>Write your cheat sheet by hand.</li><li>Solve the Desmos practice set (Q2, Q4, Q6–Q10) using both algebra and Desmos.</li></ol>
+<h4>Practice set for Maria (questions only)</h4><ol><li>Solve: 4(x + 3) − 7 = 2x + 11</li><li>3x + 2y = 16 and x − 2y = 0. What is the value of 2x − y?</li><li>What is the minimum value of f(x) = 2x² − 12x + 23?</li><li>How many real solutions does x² − 6x + 10 = 0 have?</li><li>2x + 5y = 8 and kx + 15y = 20. For what value of k does the system have no solution?</li><li>Which expression is equivalent to (x + 3)² − (x − 3)²?</li><li>Solve: √(x + 7) = x − 5</li><li>f(t) = 200(1.04)<sup>4t</sup>, where t is in years. By about what percent does f increase each year?</li><li>What is the radius of the circle x² + y² + 6x − 8y = 0?</li><li>For acute angle x, sin(x°) = cos(25°). What is x?</li></ol></div>
+<div class="foot">Amro Academy · SAT Preparation · Prepared by Mohamad Ali Amro</div>
+</div></body></html>
