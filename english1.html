@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amro Academy – SAT Reading &amp; Writing Hard Test: Craft &amp; Structure + Information &amp; Ideas</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<style>
+/* =========================================================
+   THEME
+   ========================================================= */
+:root{
+  --sky:#87CEEB; --sky-light:#e8f6fc; --sky-soft:#cdebf7; --sky-dark:#3a9fd1; --sky-deep:#1d6a96;
+  --ink:#1b1b1b; --muted:#5f6b75; --line:#d5dde3; --bg:#ffffff;
+  --green:#1e8e3e; --green-bg:#e6f4ea; --red:#c5221f; --red-bg:#fce8e6; --amber:#b06000;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);display:flex;flex-direction:column;min-height:100vh}
+button{font-family:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed;opacity:.55}
+
+/* ---------- Top bar ---------- */
+.topbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:10px 20px;background:var(--sky-light);border-bottom:1px solid var(--sky-soft)}
+.tb-left{display:flex;align-items:center;gap:12px;min-width:0}
+.tb-left img{height:44px;width:auto;border-radius:6px}
+.brand{font-weight:700;font-size:15px;color:var(--sky-deep);white-space:nowrap}
+.sec-label{font-size:14px;color:var(--ink);margin-top:2px}
+.tb-center{display:flex;flex-direction:column;align-items:center}
+.timer{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px}
+.timer.low{color:var(--red)}
+.link-btn{background:none;border:1px solid var(--line);border-radius:14px;font-size:12px;padding:2px 12px;margin-top:3px;color:var(--ink)}
+.link-btn:hover{border-color:var(--sky-dark)}
+.tb-right{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.tool-btn{background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:13px;font-weight:600;color:var(--ink)}
+.tool-btn:hover:not(:disabled){border-color:var(--sky-dark);background:var(--sky-light)}
+.tool-btn.primary{background:var(--sky-dark);border-color:var(--sky-dark);color:#fff}
+.tool-btn.primary:hover:not(:disabled){background:var(--sky-deep)}
+.tool-btn.danger{color:var(--red)}
+.tool-btn.success{background:var(--green);border-color:var(--green);color:#fff}
+
+/* ---------- Module tabs ---------- */
+.module-tabs{display:flex;align-items:center;gap:6px;padding:8px 20px 0}
+.module-tabs .tab{border:1px solid var(--line);border-bottom:none;background:#f6f8fa;padding:8px 18px;border-radius:8px 8px 0 0;font-weight:600;font-size:14px;color:var(--muted)}
+.module-tabs .tab.active{background:var(--sky);color:#0c3a52;border-color:var(--sky)}
+.status-pill{margin-left:auto;font-size:12px;font-weight:600;padding:4px 10px;border-radius:12px;background:#f1f3f4;color:var(--muted)}
+.status-pill.ok{background:var(--green-bg);color:var(--green)}
+.dash-line{height:0;border-top:3px dashed var(--sky);margin:0 0 0}
+
+/* ---------- Main ---------- */
+main{flex:1;overflow:auto;padding:0 0 24px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.q-wrap{display:grid;grid-template-columns:1fr;gap:0;margin-top:20px}
+.q-wrap.spr{grid-template-columns:minmax(260px,1fr) 1.3fr}
+.spr-dir{padding:4px 28px 20px 4px;border-right:3px solid var(--sky-soft);font-size:14.5px;line-height:1.6}
+.spr-dir h3{margin:4px 0 10px;font-size:16px}
+.spr-dir ul{padding-left:18px;margin:0 0 12px}
+.spr-dir li{margin-bottom:6px}
+.ex-table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:6px}
+.ex-table th,.ex-table td{border:1px solid var(--line);padding:6px 8px;text-align:left}
+.ex-table th{background:var(--sky-light)}
+.q-main{max-width:760px;width:100%;margin:0 auto;padding:0 4px}
+.q-wrap.spr .q-main{padding-left:28px;margin:0}
+.q-head{display:flex;align-items:center;gap:10px;background:#eef1f4;border-bottom:2px dashed #9aa5ad;padding:0 8px 0 0;margin-bottom:18px;min-height:40px}
+.q-num{background:#111;color:#fff;font-weight:700;min-width:40px;height:40px;display:flex;align-items:center;justify-content:center;font-size:17px}
+.flag-btn,.hint-btn{background:none;border:none;font-size:14px;font-weight:600;display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:6px;color:var(--ink)}
+.flag-btn:hover,.hint-btn:hover{background:#e1e6ea}
+.flag-btn.on{color:#b3261e}
+.flag-icon{display:inline-block;width:14px;height:16px}
+.hint-btn{color:var(--sky-deep);border:1px solid var(--sky);background:#fff}
+.hint-btn:hover{background:var(--sky-light)}
+.hint-btn.on{background:var(--sky);color:#0c3a52}
+.spacer{flex:1}
+.abc-btn{border:1px solid #444;background:#fff;border-radius:5px;padding:3px 6px;font-size:13px;font-weight:700;text-decoration:line-through}
+.abc-btn.on{background:var(--sky-deep);color:#fff;border-color:var(--sky-deep)}
+.q-text{font-size:17px;line-height:1.7;margin-bottom:20px}
+.q-text .katex-display{margin:.6em 0}
+.data-table{border-collapse:collapse;margin:12px auto;font-size:15px}
+.data-table th,.data-table td{border:1px solid #8b959c;padding:6px 14px;text-align:center}
+.data-table thead th{background:var(--sky-light)}
+
+/* ---------- Choices ---------- */
+.choices{display:flex;flex-direction:column;gap:12px}
+.choice-row{display:flex;align-items:center;gap:10px}
+.choice{flex:1;display:flex;align-items:center;gap:14px;text-align:left;background:#fff;border:1.5px solid #5f6b75;border-radius:var(--radius);padding:12px 14px;font-size:16px;color:var(--ink);transition:background .12s,border-color .12s;position:relative}
+.choice:hover:not(:disabled){border-color:var(--sky-dark);background:var(--sky-light)}
+.choice .letter{flex:none;width:28px;height:28px;border:1.5px solid #333;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.choice.selected{border:3px solid var(--sky-dark);background:var(--sky-light);padding:10.5px 12.5px}
+.choice.selected .letter{background:var(--sky-dark);border-color:var(--sky-dark);color:#fff}
+.choice:disabled{opacity:1;cursor:default}
+.choice.eliminated,.choice.eliminated:disabled{opacity:.45}
+.choice.eliminated::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;border-top:2px solid #222}
+.choice.correct{border:3px solid var(--green);background:var(--green-bg);padding:10.5px 12.5px}
+.choice.correct .letter{background:var(--green);border-color:var(--green);color:#fff}
+.choice.wrong{border:3px solid var(--red);background:var(--red-bg);padding:10.5px 12.5px}
+.choice.wrong .letter{background:var(--red);border-color:var(--red);color:#fff}
+.tag{margin-left:auto;font-size:12px;font-weight:700;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.tag.g{background:var(--green);color:#fff}.tag.r{background:var(--red);color:#fff}
+.elim-btn{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid #333;background:#fff;font-weight:700;font-size:13px;text-decoration:line-through;position:relative}
+.elim-btn:hover{background:#f1f1f1}
+.elim-undo{flex:none;background:none;border:none;text-decoration:underline;font-weight:700;font-size:13px;width:44px}
+
+/* ---------- SPR ---------- */
+.spr-input{width:200px;font-size:20px;padding:10px 12px;border:1.5px solid #5f6b75;border-radius:8px;border-bottom:3px solid #222;font-family:inherit}
+.spr-input:focus{outline:none;border-color:var(--sky-dark);box-shadow:0 0 0 3px var(--sky-soft)}
+.spr-input:disabled{background:#f6f8fa}
+.spr-input.correct{border-color:var(--green);background:var(--green-bg)}
+.spr-input.wrong{border-color:var(--red);background:var(--red-bg)}
+.preview{margin-top:12px;font-size:15px;color:var(--muted);min-height:34px}
+.preview b{color:var(--ink)}
+.preview .pv{font-size:20px;color:var(--ink);margin-left:6px}
+
+/* ---------- Tools under question ---------- */
+.q-tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px;padding-top:14px;border-top:1px solid var(--line)}
+.timer-btn{background:#fff;border:1.5px solid var(--sky-dark);color:var(--sky-deep);border-radius:20px;padding:6px 16px;font-weight:600;font-size:14px}
+.timer-btn.running{background:var(--sky-dark);color:#fff}
+.q-clock{font-variant-numeric:tabular-nums;font-weight:700;font-size:16px}
+.q-clock-label{font-size:13px;color:var(--muted)}
+.hint-box{margin-top:16px;background:var(--sky-light);border:1px solid var(--sky);border-left:5px solid var(--sky-dark);border-radius:8px;padding:12px 16px;font-size:15px;line-height:1.6}
+.hint-box .hint{margin-bottom:8px}
+.hint-box .hint b{color:var(--sky-deep)}
+.small-btn{background:#fff;border:1px solid var(--sky-dark);color:var(--sky-deep);border-radius:6px;padding:4px 10px;font-size:13px;font-weight:600}
+.review-box{margin-top:16px;border-radius:8px;padding:12px 16px;font-size:15px;line-height:1.6;border:1px solid var(--line);background:#fafbfc}
+.status-badge{display:inline-block;font-weight:700;padding:4px 12px;border-radius:14px;margin-bottom:8px}
+.status-badge.correct{background:var(--green-bg);color:var(--green)}
+.status-badge.wrong{background:var(--red-bg);color:var(--red)}
+.status-badge.unanswered{background:#fef7e0;color:var(--amber)}
+.ans-g{color:var(--green);font-weight:700}.ans-r{color:var(--red);font-weight:700}
+
+/* ---------- Results panel ---------- */
+.results{margin-top:18px;border:1px solid var(--sky);border-radius:12px;background:linear-gradient(180deg,var(--sky-light),#fff 120px);padding:16px 20px}
+.results-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.results-head h2{margin:0;font-size:20px;color:var(--sky-deep)}
+.big-score{font-size:30px;font-weight:800}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.stat .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.stat .v{font-size:20px;font-weight:700;margin-top:2px}
+.rtable{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff}
+.rtable th,.rtable td{border:1px solid var(--line);padding:6px 8px;text-align:left}
+.rtable th{background:var(--sky-light)}
+.rtable tr.clickable{cursor:pointer}
+.rtable tr.clickable:hover td{background:var(--sky-light)}
+.res-correct{color:var(--green);font-weight:700}.res-wrong{color:var(--red);font-weight:700}.res-unanswered{color:var(--amber);font-weight:700}
+details summary{cursor:pointer;font-weight:600;margin:10px 0 8px;color:var(--sky-deep)}
+.table-scroll{overflow-x:auto}
+
+/* ---------- Bottom bar ---------- */
+.bottombar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:10px 20px;border-top:3px dashed var(--sky);background:var(--sky-light)}
+.student{font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nav-pill{background:#111;color:#fff;border:none;border-radius:8px;padding:9px 18px;font-weight:700;font-size:14px}
+.nav-pill:hover{background:#333}
+.bb-right{display:flex;gap:10px;justify-content:flex-end}
+.nav-btn{background:var(--sky-dark);color:#fff;border:none;border-radius:22px;padding:10px 26px;font-weight:700;font-size:15px}
+.nav-btn:hover:not(:disabled){background:var(--sky-deep)}
+
+/* ---------- Modals ---------- */
+.overlay{position:fixed;inset:0;background:rgba(10,30,45,.45);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+.overlay.open{display:flex}
+.modal{background:#fff;border-radius:14px;max-width:640px;width:100%;max-height:88vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.modal.wide{max-width:820px}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--sky-light);position:sticky;top:0}
+.modal-head h3{margin:0;font-size:18px}
+.x-btn{background:none;border:none;font-size:24px;line-height:1;color:var(--muted)}
+.modal-body{padding:18px 20px;font-size:15px;line-height:1.6}
+.modal-foot{display:flex;gap:10px;justify-content:flex-end;padding:12px 20px;border-top:1px solid var(--line)}
+.name-input{width:100%;font-size:17px;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;margin-top:8px}
+.name-input:focus{outline:none;border-color:var(--sky-dark)}
+.nav-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:10px;margin:14px 0}
+.nav-cell{position:relative;height:44px;border:2px dashed #555;background:#fff;font-weight:700;font-size:15px;border-radius:4px;color:var(--sky-deep)}
+.nav-cell.answered{border:2px solid var(--sky-dark);background:var(--sky-dark);color:#fff}
+.nav-cell.current{outline:3px solid #111;outline-offset:2px}
+.nav-cell.flagged::after{content:"";position:absolute;top:-7px;right:-7px;width:14px;height:14px;background:#b3261e;clip-path:polygon(0 0,100% 30%,0 60%)}
+.nav-cell.c{background:var(--green);border:2px solid var(--green);color:#fff}
+.nav-cell.w{background:var(--red);border:2px solid var(--red);color:#fff}
+.nav-cell.u{background:#fef7e0;border:2px solid var(--amber);color:var(--amber)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:6px}
+.lg{width:16px;height:16px;border-radius:3px;display:inline-block}
+.ref-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.ref-item{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fbfdfe}
+.ref-item b{display:block;margin-bottom:4px;color:var(--sky-deep)}
+.list-q{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.chip{border:1px solid var(--sky-dark);background:#fff;color:var(--sky-deep);border-radius:14px;padding:3px 10px;font-size:13px;font-weight:600}
+.msg{padding:10px 12px;border-radius:8px;margin-top:10px;font-weight:600}
+.msg.ok{background:var(--green-bg);color:var(--green)}
+.msg.err{background:var(--red-bg);color:var(--red)}
+.msg.info{background:var(--sky-light);color:var(--sky-deep)}
+.toast{position:fixed;top:84px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:12px 20px;border-radius:10px;z-index:60;font-weight:600;display:none;max-width:90vw;text-align:center}
+.toast.show{display:block}
+
+/* ---------- Question timer (top bar) ---------- */
+.q-head{flex-wrap:wrap;row-gap:6px}
+.qtimer{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--sky-dark);background:#fff;color:var(--sky-deep);border-radius:18px;padding:5px 12px;font-weight:700;font-size:13.5px;line-height:1}
+.qtimer:hover:not(:disabled){background:var(--sky-light)}
+.qtimer .qt-clock{font-variant-numeric:tabular-nums;font-size:14px;padding-left:7px;border-left:1.5px solid currentColor;opacity:.9}
+.qtimer.running{background:var(--sky-dark);color:#fff}
+.qtimer.running:hover{background:var(--sky-deep)}
+.qtimer.running .qt-dot{width:8px;height:8px;border-radius:50%;background:#fff;animation:qtblink 1s steps(2) infinite}
+.qtimer.idle{animation:qtpulse 1.8s ease-in-out infinite}
+@keyframes qtpulse{0%,100%{box-shadow:0 0 0 0 rgba(58,159,209,.5)}50%{box-shadow:0 0 0 7px rgba(58,159,209,0)}}
+@keyframes qtblink{50%{opacity:.2}}
+.qtimer kbd{font:600 11px inherit;border:1px solid currentColor;border-radius:4px;padding:1px 4px;opacity:.7}
+.qtimer.running kbd{display:none}
+
+/* ---------- Reading and Writing passages ---------- */
+.passage{font-size:16.5px;line-height:1.75}
+.passage p{margin:0 0 12px}
+.passage ul{margin:6px 0 0;padding-left:20px}
+.passage li{margin-bottom:6px}
+.passage .data-table{margin:4px 0 12px}
+.passage caption{font-weight:700;font-size:14px;margin-bottom:6px;text-align:left}
+.blank{letter-spacing:1px;font-weight:600}
+.overlay.lock{background:var(--sky-light)}
+
+/* ---------- Freeze / overtime / review navigation ---------- */
+.tool-btn.frozen{background:#dff3fb;border-color:var(--sky-dark);color:var(--sky-deep)}
+.timer.frozen{color:var(--sky-dark)}
+.timer.over{color:var(--red)}
+.timer-sub{font-size:11px;font-weight:700;color:var(--sky-deep);letter-spacing:.4px;text-transform:uppercase;min-height:14px}
+.late-badge{font-size:12px;font-weight:700;color:var(--amber);background:#fef7e0;border:1px solid #f3d27a;border-radius:12px;padding:2px 9px;white-space:nowrap}
+.late-badge[hidden]{display:none}
+.nav-cell.late::before{content:"⏰";position:absolute;bottom:-10px;left:-8px;font-size:12px}
+.review-nav{position:sticky;top:0;z-index:5;background:#fff;border:1px solid var(--sky);border-radius:12px;padding:10px 12px;margin-top:16px;box-shadow:0 4px 14px rgba(29,106,150,.10)}
+.rv-row{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:6px}
+.rv-m{font-size:12px;font-weight:700;color:var(--muted);width:26px}
+.rv-chip{width:30px;height:28px;border-radius:6px;border:none;font-size:12px;font-weight:700;color:#fff;position:relative;padding:0}
+.rv-chip.c{background:var(--green)}.rv-chip.w{background:var(--red)}
+.rv-chip.u{background:#fef7e0;color:var(--amber);box-shadow:inset 0 0 0 1.5px var(--amber)}
+.rv-chip.cur{outline:3px solid #111;outline-offset:1px}
+.rv-chip.late::after{content:"";position:absolute;top:2px;right:2px;width:7px;height:7px;border-radius:50%;background:#ffd166;box-shadow:0 0 0 1px #8a5a00}
+.rv-chip:hover{filter:brightness(1.1)}
+.rv-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px;font-size:14px}
+.rv-actions label{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:13px;color:var(--muted);cursor:pointer}
+.rv-tip{font-size:12px;color:var(--muted);margin-top:4px}
+.q-wrap{animation:qfade .18s ease}
+@keyframes qfade{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .topbar{grid-template-columns:1fr auto;grid-template-areas:"l c" "r r"}
+  .tb-left{grid-area:l}.tb-center{grid-area:c}.tb-right{grid-area:r;justify-content:flex-start}
+  .q-wrap.spr{grid-template-columns:1fr}
+  .spr-dir{order:2;border-right:none;border-top:3px solid var(--sky-soft);padding:14px 0 0;margin-top:20px;font-size:13.5px}
+  .q-wrap.spr .q-main{padding-left:4px}
+}
+@media (max-width:560px){
+  .topbar,.bottombar,.module-tabs{padding-left:12px;padding-right:12px}
+  .wrap{padding:0 12px}
+  .brand{font-size:13px;white-space:normal}
+  .tb-left img{height:36px}
+  .timer{font-size:18px}
+  .tool-btn{padding:6px 9px;font-size:12px}
+  .bottombar{grid-template-columns:1fr 1fr;grid-template-areas:"n n" "s r"}
+  .student{grid-area:s}.nav-pill{grid-area:n;justify-self:center}.bb-right{grid-area:r}
+  .nav-btn{padding:8px 18px}
+  .q-text{font-size:16px}
+  .choice{font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<!-- ============================ TOP BAR ============================ -->
+<header class="topbar">
+  <div class="tb-left">
+    <img src="image.png" alt="Amro Academy logo" onerror="this.style.display='none'">
+    <div>
+      <div class="brand">Amro Academy – SAT R&amp;W Hard Test</div>
+      <div class="sec-label" id="secLabel">Section 2, Module 1: Math</div>
+    </div>
+  </div>
+  <div class="tb-center">
+    <div class="timer" id="moduleTimer">35:00</div>
+    <div class="timer-sub" id="timerSub"></div>
+    <button class="link-btn" id="hideTimerBtn">Hide</button>
+  </div>
+  <div class="tb-right">
+    <button class="tool-btn" id="directionsBtn">Directions</button>
+    <button class="tool-btn" id="freezeBtn">❄ Freeze Time</button>
+    <button class="tool-btn" id="correctBtn">Correct Exam</button>
+    <button class="tool-btn primary" id="submitBtn">Submit Exam</button>
+    <button class="tool-btn danger" id="resetBtn">Reset Exam</button>
+  </div>
+</header>
+
+<nav class="module-tabs">
+  <button class="tab" data-module="1">Module 1</button>
+  <button class="tab" data-module="2">Module 2</button>
+  <span class="status-pill" id="statusPill">In progress</span>
+</nav>
+<div class="dash-line"></div>
+
+<!-- ============================ MAIN ============================ -->
+<main id="main">
+  <div class="wrap">
+    <div id="results"></div>
+    <div id="questionArea"></div>
+  </div>
+</main>
+
+<!-- ============================ BOTTOM BAR ============================ -->
+<footer class="bottombar">
+  <div class="student" id="studentLabel"></div>
+  <button class="nav-pill" id="navBtn">Question 1 of 22 ▲</button>
+  <div class="bb-right">
+    <button class="nav-btn" id="backBtn">Back</button>
+    <button class="nav-btn" id="nextBtn">Next</button>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"><div class="modal" id="modal"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =========================================================
+   1. DATA — question bank
+   ========================================================= */
+const QUESTIONS = [{"id":"hcs1q1","module":1,"number":1,"domain":"Craft and Structure","skill":"Words in context","type":"mcq","passage":"<p>In her study of medieval trade networks, historian Leila Osman resists the <span class=\"blank\">______</span> tendency of earlier scholars to treat each port city in isolation; instead, she traces how merchants, credit, and rumor moved among dozens of harbors at once.</p>","question":"Which choice completes the text with the most logical and precise word or phrase?","choices":["comprehensive","nostalgic","parochial","contentious"],"correctAnswer":"C","hints":[],"solution":"Earlier scholars studied each port “in isolation,” and Osman looks at many harbors at once. The blank describes the narrow approach she rejects: parochial (limited in scope). “Comprehensive” describes her approach, the opposite."},{"id":"hcs1q2","module":1,"number":2,"domain":"Craft and Structure","skill":"Words in context","type":"mcq","passage":"<p>Although the committee's final report was <span class=\"blank\">______</span> in its praise of the program's early results, it was notably restrained in predicting whether those gains would last.</p>","question":"Which choice completes the text with the most logical and precise word or phrase?","choices":["tepid","effusive","perfunctory","equivocal"],"correctAnswer":"B","hints":[],"solution":"“Although” sets up a contrast with “notably restrained.” So the praise must be unrestrained: effusive (overflowing). “Tepid,” “equivocal” and “perfunctory” all describe restrained praise, which leaves no contrast."},{"id":"hcs1q3","module":1,"number":3,"domain":"Craft and Structure","skill":"Text structure and purpose","type":"mcq","passage":"<p>For decades, linguists assumed that whistled languages—forms of speech in which words are conveyed through whistles—were simple signaling codes with limited vocabularies. Fieldwork on La Gomera in the Canary Islands complicated this view. Researchers documented whistlers conveying complex, unplanned sentences across distances of several kilometers, and listeners understanding them with high accuracy.</p>","question":"Which choice best states the main purpose of the text?","choices":["To describe how research on one whistled language undermined a long-held assumption about such languages","To compare the accuracy of whistled and spoken languages","To explain how whistled languages first developed on La Gomera","To argue that whistled languages should be taught in schools"],"correctAnswer":"A","hints":[],"solution":"Sentence 1 gives the old assumption (simple codes), and the fieldwork “complicated this view” with evidence of complex sentences. Origins, schools and a comparison with spoken language are never discussed."},{"id":"hcs1q4","module":1,"number":4,"domain":"Craft and Structure","skill":"Text structure and purpose","type":"mcq","passage":"<p>Many economists predicted that the rise of online shopping would empty city centers of retail stores. <u>Yet in several European cities, the number of independent bookstores grew during the same period in which online book sales soared.</u> Researchers attribute this growth partly to customers' desire for curated selections and events that websites cannot easily provide.</p>","question":"Which choice best describes the function of the underlined sentence in the text as a whole?","choices":["It presents a development that runs counter to a prediction described in the previous sentence.","It introduces the researchers' explanation for a trend.","It explains why online book sales increased.","It offers evidence that confirms the economists' prediction."],"correctAnswer":"A","hints":[],"solution":"“Yet” signals a contrast: bookstores grew even though economists predicted stores would disappear. The researchers' explanation comes in the next sentence, a common trap."},{"id":"hcs1q5","module":1,"number":5,"domain":"Craft and Structure","skill":"Cross-text connections","type":"mcq","passage":"<p><b>Text 1</b><br>Many art historians hold that the Renaissance painter's late works, with their loose, visible brushstrokes, reflect a deliberate choice to emphasize emotion over precision.</p><p><b>Text 2</b><br>Conservator Paola Ricci notes that X-ray analysis of several late paintings reveals detailed, carefully planned underdrawings beneath the loose surface strokes. Ricci argues that the painter clearly remained capable of precise work, though she does not rule out the possibility that failing eyesight played some role in the looser finish.</p>","question":"Based on the texts, how would Ricci (Text 2) most likely respond to the art historians in Text 1?","choices":["By arguing that X-ray analysis cannot reveal anything about an artist's intentions","By agreeing that the late works lack any detailed preparation","By rejecting their view and claiming that failing eyesight alone caused the loose brushwork","By offering evidence consistent with their view that the loose style did not result from a loss of skill, while leaving open the possibility of another influence"],"correctAnswer":"D","hints":[],"solution":"The detailed underdrawings show the painter could still work precisely, which fits the historians' view of a deliberate choice. But Ricci leaves room for eyesight as a factor. “Eyesight alone” is too extreme, and “lack any detailed preparation” contradicts the X-rays."},{"id":"hcs1q6","module":1,"number":6,"domain":"Craft and Structure","skill":"Cross-text connections","type":"mcq","passage":"<p><b>Text 1</b><br>Psychologist Dana Cole argues that multitasking is a myth: what feels like doing two things at once is actually rapid switching between tasks, and every switch carries a small cost in time and accuracy.</p><p><b>Text 2</b><br>A team led by Arjun Rao found that experienced pilots could monitor flight instruments while speaking with air traffic control with no measurable loss of accuracy. The researchers suggest that extensive practice can make some combinations of tasks nearly automatic.</p>","question":"Based on the texts, how would Rao's team (Text 2) most likely respond to Cole's argument (Text 1)?","choices":["By agreeing that switching between tasks always reduces accuracy","By arguing that pilots should not speak with air traffic control while flying","By claiming that most people can perform any two tasks at once without cost","By suggesting that the costs she describes may not apply to well-practiced combinations of tasks"],"correctAnswer":"D","hints":[],"solution":"Rao's pilots showed no accuracy loss because of practice, so Cole's “every switch carries a cost” may not hold for practiced tasks. “Most people … any two tasks” overgeneralizes from experienced pilots."},{"id":"hcs1q7","module":1,"number":7,"domain":"Information and Ideas","skill":"Central ideas and details","type":"mcq","passage":"<p>Coral reefs cover less than 1 percent of the ocean floor, yet they support roughly a quarter of all known marine species. Scientists once attributed this richness mainly to the warm, sunlit waters in which reefs grow. More recent work emphasizes the reefs' physical complexity: the countless crevices, branches, and caves formed by coral skeletons create a vast range of microhabitats, allowing many species with different needs to live side by side.</p>","question":"Which choice best states the main idea of the text?","choices":["Most marine species depend on coral reefs for food.","Coral reefs grow only in warm, sunlit waters.","Coral reefs cover a smaller area of the ocean floor than scientists once believed.","Recent research suggests that the physical structure of coral reefs is a key reason they support so many species."],"correctAnswer":"D","hints":[],"solution":"The text moves from the old explanation (warm water) to the newer emphasis: physical complexity creates many habitats. The warm-water choice is the old view, and the others aren't stated."},{"id":"hcs1q8","module":1,"number":8,"domain":"Information and Ideas","skill":"Central ideas and details","type":"mcq","passage":"<p>The following text is from a novel.</p><p>When the letter finally came, Ines did not open it at once. She set it on the mantel beside the clock and went about her chores—sweeping the step, mending the curtain—glancing at the envelope each time she passed, as if it might change its mind about what it contained.</p>","question":"Which choice best states the main idea of the text?","choices":["Ines plans to give the letter to someone else.","Ines is uncertain about who sent the letter.","Ines delays opening the letter because she is anxious about what it might say.","Ines is too busy with her chores to read the letter."],"correctAnswer":"C","hints":[],"solution":"She keeps glancing at it “as if it might change its mind about what it contained”: she fears its contents. The chores are a way to delay, not the reason."},{"id":"hcs1q9","module":1,"number":9,"domain":"Information and Ideas","skill":"Command of evidence (textual)","type":"mcq","passage":"<p>Researchers studying a population of songbirds found that females preferred males with longer, more complex songs. The researchers hypothesize that song complexity signals how healthy a male was during his early development, because birds that experience food shortages as nestlings develop smaller brain regions for learning song.</p>","question":"Which finding, if true, would most directly support the researchers' hypothesis?","choices":["Song complexity varies more among males in large populations than in small ones.","Adult males with abundant food sang more often than adult males with limited food.","Males given limited food as nestlings later produced shorter, simpler songs than well-fed males, even after both groups received abundant food as adults.","Females that heard complex songs laid more eggs than females that heard simple songs."],"correctAnswer":"C","hints":[],"solution":"The hypothesis links early (nestling) food shortage to simpler songs. Only the first finding tests early development and rules out adult diet. The adult-food finding is about adults, not development."},{"id":"hcs1q10","module":1,"number":10,"domain":"Information and Ideas","skill":"Command of evidence (textual)","type":"mcq","passage":"<p>In a poem, the speaker suggests that memories of a childhood home become more vivid, rather than less, as time passes.</p>","question":"Which quotation from the poem most effectively illustrates the claim?","choices":["“My mother sang there softly while she sewed, / Beside the window facing the old road.”","“The years that should have dimmed that kitchen's light / Have only made its every corner bright.”","“I left that house when I was barely ten, / And never walked its narrow halls again.”","“Some nights I cannot picture it at all; / Its rooms grow faint, its colors start to fall.”"],"correctAnswer":"B","hints":[],"solution":"The claim: memories grow more vivid over time. “The years that should have dimmed … have only made … bright” says exactly that. The “rooms grow faint” quote says the opposite."},{"id":"hcs1q11","module":1,"number":11,"domain":"Information and Ideas","skill":"Command of evidence (textual)","type":"mcq","passage":"<p>A research team claims that a newly identified gene variant protects carriers from a certain heart disease, noting that among 5,000 participants, carriers of the variant were 40% less likely than non-carriers to develop the disease.</p>","question":"Which finding, if true, would most directly weaken the team's claim?","choices":["The variant is more common in some regions than in others.","Participants with two copies of the variant were even less likely to develop the disease than those with one copy.","Carriers of the variant were also far more likely than non-carriers to exercise regularly and to avoid smoking, both of which lower the risk of the disease.","The disease is among the leading causes of death worldwide."],"correctAnswer":"C","hints":[],"solution":"If carriers also exercise more and smoke less, those habits could explain the lower risk instead of the gene: another cause weakens the claim. Two copies → even lower risk would support it."},{"id":"hcs1q12","module":1,"number":12,"domain":"Information and Ideas","skill":"Command of evidence (quantitative)","type":"mcq","passage":"<table class=\"data-table\"><caption>Percentage of Survey Respondents Who Get News from Each Source, by Age</caption><thead><tr><th>Source</th><th>18–29</th><th>30–49</th><th>50–64</th><th>65+</th></tr></thead><tbody><tr><td>Social media</td><td>62%</td><td>48%</td><td>31%</td><td>18%</td></tr><tr><td>Television</td><td>21%</td><td>37%</td><td>58%</td><td>74%</td></tr></tbody></table><p>A media researcher notes that younger respondents favor social media over television as a news source, while the pattern is reversed among older respondents. For example, <span class=\"blank\">______</span></p>","question":"Which choice most effectively uses data from the table to complete the example?","choices":["48% of respondents aged 30–49 get news from social media, and 37% get news from television.","62% of respondents aged 18–29 get news from social media compared with 21% from television, whereas 74% of those aged 65 and older get news from television compared with 18% from social media.","television use rises from 21% among respondents aged 18–29 to 74% among those aged 65 and older.","social media use is higher among respondents aged 18–29 than among those aged 30–49."],"correctAnswer":"B","hints":[],"solution":"The example must show both halves: young prefer social media, and old prefer television. Only the first choice compares both sources for both a young and an old group. The television-only choice never compares with social media."},{"id":"hcs1q13","module":1,"number":13,"domain":"Information and Ideas","skill":"Command of evidence (quantitative)","type":"mcq","passage":"<table class=\"data-table\"><caption>Average Annual Wheat Yield (tons per hectare)</caption><thead><tr><th>Year</th><th>Field A (no cover crop)</th><th>Field B (cover crop)</th></tr></thead><tbody><tr><td>2019</td><td>5.1</td><td>5.0</td></tr><tr><td>2020</td><td>4.8</td><td>5.1</td></tr><tr><td>2021</td><td>4.6</td><td>5.3</td></tr><tr><td>2022</td><td>4.3</td><td>5.4</td></tr></tbody></table><p>Agronomists compared two similar fields over four years and concluded that planting a cover crop helped maintain soil productivity over time.</p>","question":"Which choice best describes data from the table that support the agronomists' conclusion?","choices":["Field A's yield declined each year, from 5.1 to 4.3 tons per hectare, while Field B's yield rose from 5.0 to 5.4 tons per hectare.","Field B's yield was 5.4 tons per hectare in 2022.","In 2019, Field A's yield was slightly higher than Field B's yield.","Both fields produced more than 4 tons per hectare in every year."],"correctAnswer":"A","hints":[],"solution":"“Over time” requires a trend comparison: without the cover crop yields fell every year, and with it they rose. The other choices give a single year or a fact true of both fields."},{"id":"hcs1q14","module":1,"number":14,"domain":"Information and Ideas","skill":"Inferences","type":"mcq","passage":"<p>In many bird species, chicks beg loudly for food, and parents tend to feed the loudest chicks first. Loud begging, however, can attract predators to the nest. Biologists have found that chicks of species that nest in enclosed tree cavities beg far more loudly than chicks of species that nest on open branches. This pattern suggests that <span class=\"blank\">______</span></p>","question":"Which choice most logically completes the text?","choices":["chicks in tree cavities receive more food than chicks in open nests.","parents of open-nesting species feed their chicks less often.","predators are unable to locate nests in tree cavities.","the risk of attracting predators may limit how loudly chicks beg in species with more exposed nests."],"correctAnswer":"D","hints":[],"solution":"Loud begging attracts predators, and chicks in exposed nests beg more quietly → predation risk likely keeps them quiet. “Unable to locate” is too absolute, and food amounts are never compared."},{"id":"hcs1q15","module":1,"number":15,"domain":"Information and Ideas","skill":"Inferences","type":"mcq","passage":"<p>A historian examining eighteenth-century shipping records from a port found that ships arriving from one particular city were often recorded as carrying “sundry goods” rather than itemized cargo. Itemized records were required for goods subject to import taxes, while untaxed goods could be listed generally. Because that city was a major producer of heavily taxed textiles, the historian concluded that <span class=\"blank\">______</span></p>","question":"Which choice most logically completes the text?","choices":["some of the cargo listed as “sundry goods” may have been textiles recorded in a way that avoided taxes.","the port did not collect import taxes on textiles.","all ships from the city carried only untaxed goods.","the city stopped producing textiles during the eighteenth century."],"correctAnswer":"A","hints":[],"solution":"Taxed goods had to be itemized, the city made taxed textiles, yet its cargo was listed generally → textiles may have been hidden under “sundry goods.” “All ships … only untaxed goods” is absolute and ignores the suspicion."},{"id":"hcs2q1","module":2,"number":1,"domain":"Craft and Structure","skill":"Words in context","type":"mcq","passage":"<p>The biographer's portrait of the inventor is far from <span class=\"blank\">______</span>: while acknowledging his genuine brilliance, she documents in equal detail the ruthlessness with which he claimed credit for his assistants' ideas.</p>","question":"Which choice completes the text with the most logical and precise word or phrase?","choices":["uncritical","chronological","technical","unflattering"],"correctAnswer":"A","hints":[],"solution":"She praises his brilliance but also documents his ruthlessness, so she doesn't only praise him: the portrait is “far from uncritical.” “Far from unflattering” would mean she only flattered him, which the ruthlessness contradicts."},{"id":"hcs2q2","module":2,"number":2,"domain":"Craft and Structure","skill":"Words in context","type":"mcq","passage":"<p>The following text is from a novel.</p><p>The old judge was known throughout the county for his <u>dry</u> remarks, which he delivered without the faintest smile, so that newcomers were never sure whether he meant to amuse them.</p>","question":"As used in the text, what does the word “dry” most nearly mean?","choices":["harsh and unkind","dull and boring","subtly humorous","lacking moisture"],"correctAnswer":"C","hints":[],"solution":"Newcomers weren't sure if he “meant to amuse them,” and he spoke without smiling: dry humor, funny in a deadpan way. “Dull” misses the humor, and “lacking moisture” is the literal meaning."},{"id":"hcs2q3","module":2,"number":3,"domain":"Craft and Structure","skill":"Text structure and purpose","type":"mcq","passage":"<p>The following text is from a short story.</p><p>For years the orchard had been the pride of the valley. Visitors came each spring to walk beneath the blossoms, and the Delacroix family sold its apples in markets three towns away. Now the trees stood bare in April, their branches gray and brittle, and the path the visitors had worn was disappearing under weeds.</p>","question":"Which choice best describes the overall structure of the text?","choices":["It describes a place as it once was and then contrasts that with its present decline.","It explains the causes of a natural disaster in the valley.","It presents a character's memories and then her decision to leave the valley.","It recounts the history of a family business from its founding to its sale."],"correctAnswer":"A","hints":[],"solution":"“For years … pride of the valley” (past glory) → “Now … bare … brittle … disappearing” (present decline). No founding, sale, causes or character decision appear."},{"id":"hcs2q4","module":2,"number":4,"domain":"Craft and Structure","skill":"Cross-text connections","type":"mcq","passage":"<p><b>Text 1</b><br>Archaeologists have traditionally viewed the large stone platforms at the site as ceremonial structures, citing their careful construction and their alignment with the summer solstice.</p><p><b>Text 2</b><br>Archaeologist Wen Li notes that excavations around the platforms uncovered grinding stones, storage pits, and charred grain. Li does not dispute that the platforms are aligned with the solstice but argues that their primary use was likely agricultural, perhaps for drying and processing harvests.</p>","question":"Based on the texts, Li (Text 2) and the archaeologists in Text 1 would most likely agree that the platforms","choices":["were used mainly to process harvests.","are aligned with the summer solstice.","were used mainly for ceremonies.","were built more carelessly than other structures at the site."],"correctAnswer":"B","hints":[],"solution":"Text 1 cites the solstice alignment, and Li “does not dispute” it. They disagree about the main use (ceremonial vs. agricultural)."},{"id":"hcs2q5","module":2,"number":5,"domain":"Craft and Structure","skill":"Cross-text connections","type":"mcq","passage":"<p><b>Text 1</b><br>Many urban planners argue that adding lanes to congested highways is an effective way to reduce traffic delays.</p><p><b>Text 2</b><br>Transportation researchers have documented a pattern known as induced demand: when highway capacity increases, more people choose to drive, and within a few years congestion often returns to its previous level.</p>","question":"Based on the texts, how would the researchers in Text 2 most likely respond to the planners' argument in Text 1?","choices":["By arguing that any reduction in delays from new lanes is likely to be temporary","By claiming that people drive less when highways are widened","By arguing that adding lanes increases delays immediately","By agreeing that new lanes permanently reduce congestion"],"correctAnswer":"A","hints":[],"solution":"Induced demand: congestion “returns to its previous level” within a few years, so the benefit is temporary. Nothing says delays rise immediately, and more people drive, not fewer."},{"id":"hcs2q6","module":2,"number":6,"domain":"Information and Ideas","skill":"Central ideas and details","type":"mcq","passage":"<p>Before the invention of reliable sea clocks, sailors could measure their latitude—their north-south position—by observing the angle of the Sun or stars. Longitude, their east-west position, was far harder to determine, because it required knowing the exact time at a reference location while at sea. Pendulum clocks failed on rolling ships. Only in the eighteenth century, when John Harrison built a clock that kept accurate time despite the motion and temperature changes at sea, did determining longitude become practical.</p>","question":"Which choice best states the main idea of the text?","choices":["Sailors used the stars to measure latitude more accurately than longitude.","Pendulum clocks were the most accurate timekeepers of the eighteenth century.","John Harrison was the first person to measure latitude at sea.","Determining longitude at sea became practical only after the development of a clock that remained accurate aboard ships."],"correctAnswer":"D","hints":[],"solution":"The text builds to one point: longitude needed accurate time at sea, which Harrison's clock finally provided. The latitude choice is a detail, and the others are false or unstated."},{"id":"hcs2q7","module":2,"number":7,"domain":"Information and Ideas","skill":"Command of evidence (textual)","type":"mcq","passage":"<p>Sociologist Amara Diallo hypothesizes that people who move to a new city form friendships mainly through repeated, unplanned encounters—in hallways, at bus stops, or in local shops—rather than through organized activities such as clubs.</p>","question":"Which finding, if true, would most directly support Diallo's hypothesis?","choices":["New residents who joined clubs reported feeling less lonely than those who did not join clubs.","People who moved to large cities reported more unplanned encounters than those who moved to small towns.","Most new residents surveyed said their closest new friends were people they had first met repeatedly by chance near their homes, and few named friends they had met through clubs.","Most new residents said they hoped to make new friends within their first year."],"correctAnswer":"C","hints":[],"solution":"The hypothesis compares two sources of friendship. The first finding favors chance encounters and shows clubs mattered little. The large-city finding counts encounters but never connects them to friendships."},{"id":"hcs2q8","module":2,"number":8,"domain":"Information and Ideas","skill":"Command of evidence (textual)","type":"mcq","passage":"<p>In a novel, the narrator portrays her grandfather as outwardly stern but privately tender.</p>","question":"Which quotation from the novel most effectively illustrates this portrayal?","choices":["“He laughed easily and often, and the neighbors' children followed him everywhere.”","“His house stood at the end of a long road lined with poplars.”","“He rose before dawn every day of his life and expected the rest of us to do the same.”","“At the table he spoke only to correct our manners; yet each night I found a peppermint, unwrapped and waiting, on my pillow.”"],"correctAnswer":"D","hints":[],"solution":"Two parts: stern in public (correcting manners) and tender in private (the peppermint). The dawn quote shows only sternness, and the laughing quote only warmth."},{"id":"hcs2q9","module":2,"number":9,"domain":"Information and Ideas","skill":"Command of evidence (textual)","type":"mcq","passage":"<p>A city's transit agency claims that a fare reduction introduced in January caused the 12% increase in bus ridership recorded that year.</p>","question":"Which finding, if true, would most directly weaken the agency's claim?","choices":["Bus ridership in the city is highest during the morning rush hour.","Bus ridership in the city had grown by about 12% per year in each of the three years before the fare reduction.","The fare reduction lowered the agency's revenue per rider.","Ridership grew most on the routes where the fare reduction saved riders the most money."],"correctAnswer":"B","hints":[],"solution":"If ridership was already rising 12% a year before the change, the same growth would likely have happened anyway, so the fare cut may not be the cause. Bigger growth where savings were largest would support the claim."},{"id":"hcs2q10","module":2,"number":10,"domain":"Information and Ideas","skill":"Command of evidence (quantitative)","type":"mcq","passage":"<table class=\"data-table\"><caption>Bee Visits per Hour to Flowers of Two Colors</caption><thead><tr><th>Air temperature</th><th>Blue flowers</th><th>Yellow flowers</th></tr></thead><tbody><tr><td>15°C</td><td>12</td><td>9</td></tr><tr><td>20°C</td><td>18</td><td>17</td></tr><tr><td>25°C</td><td>20</td><td>26</td></tr><tr><td>30°C</td><td>14</td><td>22</td></tr></tbody></table><p>Researchers concluded that the bees' preference between the two flower colors depended on air temperature.</p>","question":"Which choice most effectively uses data from the table to support the researchers' conclusion?","choices":["At every temperature, bees made at least 9 visits per hour to flowers of each color.","At 15°C, bees visited blue flowers more often than yellow flowers (12 versus 9 visits per hour), but at 30°C they visited yellow flowers more often (22 versus 14).","Visits to blue flowers increased from 15°C to 25°C.","Bees visited yellow flowers most often at 25°C, with 26 visits per hour."],"correctAnswer":"B","hints":[],"solution":"A preference that depends on temperature means the favorite color changes: blue wins at 15°C, and yellow wins at 30°C. The other choices describe one color or no comparison."},{"id":"hcs2q11","module":2,"number":11,"domain":"Information and Ideas","skill":"Command of evidence (quantitative)","type":"mcq","passage":"<table class=\"data-table\"><caption>Share of a City's Electricity Generated from Solar Power</caption><thead><tr><th>Year</th><th>Share</th></tr></thead><tbody><tr><td>2016</td><td>4%</td></tr><tr><td>2018</td><td>9%</td></tr><tr><td>2020</td><td>15%</td></tr><tr><td>2022</td><td>18%</td></tr></tbody></table><p>An energy analyst claims that solar power's share of the city's electricity grew throughout the period shown but that its growth slowed in the final years.</p>","question":"Which choice most effectively uses data from the table to support the analyst's claim?","choices":["Solar's share more than quadrupled, from 4% in 2016 to 18% in 2022.","Solar's share grew by 6 percentage points from 2018 to 2020.","Solar's share rose by 5 or 6 percentage points in each two-year period from 2016 to 2020 but by only 3 points from 2020 to 2022.","Solar's share was 15% in 2020."],"correctAnswer":"C","hints":[],"solution":"The claim has two parts: growth throughout and a slowdown at the end. Increases of 5 and 6 points, then only 3, show both. “More than quadrupled” proves growth but not the slowdown."},{"id":"hcs2q12","module":2,"number":12,"domain":"Information and Ideas","skill":"Command of evidence (quantitative)","type":"mcq","passage":"<table class=\"data-table\"><caption>Daily Vegetable Servings and Self-Reported Energy (1–10 scale)</caption><thead><tr><th>Servings per day</th><th>Average energy rating</th></tr></thead><tbody><tr><td>0–1</td><td>5.2</td></tr><tr><td>2–3</td><td>6.4</td></tr><tr><td>4–5</td><td>6.1</td></tr><tr><td>6 or more</td><td>7.0</td></tr></tbody></table><p>A nutrition researcher claims that in the survey, each increase in daily vegetable servings was associated with a higher average energy rating.</p>","question":"Which choice most effectively uses data from the table to weaken the researcher's claim?","choices":["The average energy rating rose from 5.2 to 6.4 between the two lowest serving groups.","Participants eating 0–1 servings per day reported an average energy rating of 5.2.","Participants eating 6 or more servings per day reported the highest average energy rating, 7.0.","Participants eating 4–5 servings per day reported a lower average energy rating (6.1) than those eating 2–3 servings (6.4)."],"correctAnswer":"D","hints":[],"solution":"“Each increase … higher energy” is false if any step goes down: 2–3 servings (6.4) → 4–5 servings (6.1) drops. The other choices fit the claim."},{"id":"hcs2q13","module":2,"number":13,"domain":"Information and Ideas","skill":"Inferences","type":"mcq","passage":"<p>Some plants produce nectar containing small amounts of caffeine. In laboratory experiments, honeybees that fed on caffeinated nectar were more likely than other bees to remember the scent of the flower that provided it. Because bees that remember a flower's scent tend to return to flowers of the same species, plants that produce caffeinated nectar may <span class=\"blank\">______</span></p>","question":"Which choice most logically completes the text?","choices":["receive more repeat visits from pollinators than similar plants whose nectar lacks caffeine.","produce more nectar than plants whose nectar lacks caffeine.","lose their scent more quickly than other plants.","be avoided by bees that dislike the taste of caffeine."],"correctAnswer":"A","hints":[],"solution":"Caffeine → bees remember the scent → bees return to the same species → more repeat visits. Nectar amount and scent loss are never discussed, and avoidance contradicts the text."},{"id":"hcs2q14","module":2,"number":14,"domain":"Information and Ideas","skill":"Inferences","type":"mcq","passage":"<p>When a language borrows a word from another language, the borrowed word often keeps sounds that are rare in the borrowing language. Over generations, however, speakers tend to adjust such sounds to fit their own language's patterns. A linguist studying Language X found that words it borrowed centuries ago now follow Language X's sound patterns, while words borrowed within the last few decades still contain sounds that are rare in Language X. This finding suggests that <span class=\"blank\">______</span></p>","question":"Which choice most logically completes the text?","choices":["recently borrowed words will never be adjusted to Language X's sound patterns.","Language X has stopped borrowing words from other languages.","speakers of Language X cannot pronounce sounds from other languages.","the adjustment of borrowed words' sounds is a gradual process that takes considerable time."],"correctAnswer":"D","hints":[],"solution":"Old borrowings are adjusted and recent ones aren't yet → the adjustment happens slowly, over generations. “Will never be adjusted” is too absolute and contradicts the pattern."},{"id":"hcs2q15","module":2,"number":15,"domain":"Information and Ideas","skill":"Inferences","type":"mcq","passage":"<p>Researchers studying a lake found that its population of <i>Daphnia</i>, a tiny crustacean, declined sharply in years when a certain fish species was abundant, because the fish eat <i>Daphnia</i>. <i>Daphnia</i>, in turn, feed mainly on algae. Therefore, in years when the fish are abundant, the researchers would most likely expect to observe <span class=\"blank\">______</span></p>","question":"Which choice most logically completes the text?","choices":["lower levels of algae in the lake.","a decline in the fish population.","higher levels of algae in the lake.","an increase in the Daphnia population."],"correctAnswer":"C","hints":[],"solution":"Follow the chain: more fish → fewer Daphnia → fewer algae eaten → more algae. “Lower algae” reverses the last link, and Daphnia decline, not increase."}];
+
+/* =========================================================
+   2. CONFIG
+   ========================================================= */
+const EMAILJS_CONFIG = {
+  publicKey: "r7tBHktw3unegDdMM",
+  serviceId: "service_6gulv0u",
+  templateId: "template_nxcnl2g"
+};
+const RECIPIENT_EMAIL = "amroacademylb@gmail.com";
+
+const STORAGE_KEY = "amroacademy_rw_hard_csii_v1";
+const MODULE_TIME_MS = 17.5 * 60 * 1000;
+const DOMAINS = ["Craft and Structure", "Information and Ideas"];
+const LETTERS = ["A", "B", "C", "D"];
+
+/* =========================================================
+   3. STATE & STORAGE
+   ========================================================= */
+function freshState() {
+  return {
+    studentName: "",
+    currentModule: 1,
+    currentIndex: { 1: 0, 2: 0 },
+    answers: {},        // qid -> "A".."D" or SPR string
+    eliminated: {},     // qid -> ["B", ...]
+    eliminatorOn: {},   // qid -> bool
+    marked: {},         // qid -> bool
+    qTimers: {},        // qid -> { acc: ms, start: timestamp|null }
+    hintOpen: {},       // qid -> bool
+    hintLevel: {},      // qid -> 0|1|2 (hints revealed)
+    moduleTimers: { 1: { elapsed: 0, start: null }, 2: { elapsed: 0, start: null } },
+    timeUpShown: { 1: false, 2: false },
+    timerHidden: false,
+    submitted: false, submittedAt: null, emailSent: false,
+    corrected: false, correctedAt: null,
+    resultsOpen: true,
+    frozen: false,           // Freeze Time on/off
+    lateAnswers: {},         // qid -> true when answered after the module time ran out
+    reviewOnlyMistakes: false
+  };
+}
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return freshState();
+    const s = JSON.parse(raw);
+    const base = freshState();
+    return Object.assign(base, s, {
+      currentIndex: Object.assign(base.currentIndex, s.currentIndex || {}),
+      moduleTimers: Object.assign(base.moduleTimers, s.moduleTimers || {}),
+      timeUpShown: Object.assign(base.timeUpShown, s.timeUpShown || {})
+    });
+  } catch (e) { return freshState(); }
+}
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) { /* storage full or blocked */ }
+}
+let state = loadState();
+let sending = false;
+
+/* =========================================================
+   4. HELPERS
+   ========================================================= */
+const $ = (id) => document.getElementById(id);
+const byModule = (m) => QUESTIONS.filter(q => q.module === m).sort((a, b) => a.number - b.number);
+const findQ = (id) => QUESTIONS.find(q => q.id === id);
+const currentQ = () => byModule(state.currentModule)[state.currentIndex[state.currentModule]];
+const isLocked = () => state.submitted || state.corrected;
+const hasAnswer = (q) => { const a = state.answers[q.id]; return a !== undefined && a !== null && String(a).trim() !== ""; };
+
+function fmt(ms) {
+  ms = Math.max(0, ms);
+  const total = Math.floor(ms / 1000);
+  const m = Math.floor(total / 60), s = total % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function typeset(el) {
+  if (window.renderMathInElement && el) {
+    renderMathInElement(el, {
+      delimiters: [{ left: "\\[", right: "\\]", display: true }, { left: "\\(", right: "\\)", display: false }],
+      throwOnError: false
+    });
+  }
+}
+function toast(msg, ms = 3500) {
+  const t = $("toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), ms);
+}
+
+/* =========================================================
+   5. TIMERS (module countdown + per-question stopwatch)
+   ========================================================= */
+function moduleElapsed(m) {
+  const t = state.moduleTimers[m];
+  return t.elapsed + (t.start ? Date.now() - t.start : 0);
+}
+function pauseModule(m) {
+  const t = state.moduleTimers[m];
+  if (t.start) { t.elapsed += Date.now() - t.start; t.start = null; }
+}
+function startModule(m) {
+  const t = state.moduleTimers[m];
+  if (!t.start && !isLocked() && state.studentName && !state.frozen) t.start = Date.now();
+}
+function qt(id) {
+  if (!state.qTimers[id]) state.qTimers[id] = { acc: 0, start: null };
+  return state.qTimers[id];
+}
+const qElapsed = (id) => { const t = qt(id); return t.acc + (t.start ? Date.now() - t.start : 0); };
+function stopQ(id) { const t = qt(id); if (t.start) { t.acc += Date.now() - t.start; t.start = null; } }
+function stopAllQ() { Object.keys(state.qTimers).forEach(stopQ); }
+function startQ(id) { if (state.frozen) return; stopAllQ(); qt(id).start = Date.now(); }
+const isOvertime = (m) => moduleElapsed(m) >= MODULE_TIME_MS;
+function markTiming(q) {
+  if (!hasAnswer(q)) delete state.lateAnswers[q.id];
+  else if (isOvertime(q.module)) state.lateAnswers[q.id] = true;
+}
+function stopAllTimers() { stopAllQ(); pauseModule(1); pauseModule(2); }
+
+function tick() {
+  const m = state.currentModule;
+  const remaining = MODULE_TIME_MS - moduleElapsed(m);
+  const el = $("moduleTimer");
+  const over = remaining <= 0;
+  el.textContent = state.timerHidden ? "" : (over ? "+" + fmt(-remaining) : fmt(remaining));
+  el.classList.toggle("low", !over && remaining < 5 * 60 * 1000);
+  el.classList.toggle("over", over);
+  el.classList.toggle("frozen", !!state.frozen);
+  const sub = $("timerSub");
+  if (sub) sub.textContent = state.frozen && !isLocked() ? "❄ Time frozen" : (over && !isLocked() ? "Time's up · overtime" : "");
+  if (over && !state.timeUpShown[m] && !isLocked()) {
+    state.timeUpShown[m] = true; saveState();
+    toast("Time is up for Module " + m + ". You can keep answering, but new answers will be marked as answered after time.", 8000);
+  }
+  const q = currentQ();
+  const clock = $("qClock");
+  if (q && clock) clock.textContent = fmt(qElapsed(q.id));
+}
+
+/* =========================================================
+   6. GRADING
+   ========================================================= */
+function parseNum(str) {
+  if (str === undefined || str === null) return NaN;
+  const s = String(str).trim();
+  if (/^-?(\d+\.?\d*|\.\d+)\/(\d+\.?\d*|\.\d+)$/.test(s)) {
+    const [a, b] = s.split("/").map(Number);
+    return b === 0 ? NaN : a / b;
+  }
+  if (/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return Number(s);
+  return NaN;
+}
+function normalizeSpr(s) {
+  let t = String(s).trim().replace(/\s+/g, "");
+  if (/^-?0\.\d/.test(t)) t = t.replace("0.", ".");
+  return t;
+}
+function isCorrect(q, ans) {
+  if (ans === undefined || ans === null || String(ans).trim() === "") return false;
+  if (q.type === "mcq") return ans === q.correctAnswer;
+  const n = normalizeSpr(ans);
+  if (q.acceptedAnswers.some(a => normalizeSpr(a) === n)) return true;
+  const v = parseNum(ans), target = parseNum(q.correctAnswer);
+  return !isNaN(v) && !isNaN(target) && Math.abs(v - target) < 1e-9;
+}
+function statusOf(q) {
+  if (!hasAnswer(q)) return "unanswered";
+  return isCorrect(q, state.answers[q.id]) ? "correct" : "wrong";
+}
+function buildStats() {
+  const rows = QUESTIONS.map(q => ({
+    q, status: statusOf(q), time: qElapsed(q.id), hints: state.hintLevel[q.id] || 0,
+    late: hasAnswer(q) && !!state.lateAnswers[q.id],
+    answer: hasAnswer(q) ? String(state.answers[q.id]) : "—"
+  }));
+  const total = rows.filter(r => r.status === "correct").length;
+  const perModule = [1, 2].map(m => {
+    const rs = rows.filter(r => r.q.module === m);
+    return { m, correct: rs.filter(r => r.status === "correct").length, onTime: rs.filter(r => r.status === "correct" && !r.late).length, late: rs.filter(r => r.late).length, total: rs.length, time: moduleElapsed(m) };
+  });
+  const perDomain = DOMAINS.map(d => {
+    const rs = rows.filter(r => r.q.domain === d);
+    const correct = rs.filter(r => r.status === "correct").length;
+    const time = rs.reduce((s, r) => s + r.time, 0);
+    return { d, correct, total: rs.length, pct: rs.length ? Math.round(correct / rs.length * 100) : 0, avg: rs.length ? time / rs.length : 0, hints: rs.reduce((s, r) => s + r.hints, 0) };
+  });
+  const totalTime = rows.reduce((s, r) => s + r.time, 0);
+  const hintsUsed = rows.reduce((s, r) => s + r.hints, 0);
+  const correctNoHint = rows.filter(r => r.status === "correct" && r.hints === 0).length;
+  const onTime = rows.filter(r => r.status === "correct" && !r.late).length;
+  const lateCount = rows.filter(r => r.late).length;
+  return { rows, total, perModule, perDomain, totalTime, hintsUsed, correctNoHint, onTime, lateCount, count: rows.length };
+}
+const correctDisplay = (q) => q.type === "mcq" ? q.correctAnswer : q.acceptedAnswers.join(" or ");
+const statusLabel = (s) => ({ correct: "Correct", wrong: "Wrong", unanswered: "Unanswered" }[s]);
+
+/* =========================================================
+   7. RENDERING
+   ========================================================= */
+function render() {
+  renderTop();
+  renderResults();
+  renderQuestion();
+  renderBottom();
+  tick();
+}
+
+function renderTop() {
+  const m = state.currentModule;
+  $("secLabel").textContent = "Section 1, Module " + m + ": Reading and Writing";
+  $("hideTimerBtn").textContent = state.timerHidden ? "Show" : "Hide";
+  document.querySelectorAll(".module-tabs .tab").forEach(b => b.classList.toggle("active", Number(b.dataset.module) === m));
+  const pill = $("statusPill");
+  const parts = [];
+  if (state.frozen && !isLocked()) parts.push("❄ Time frozen");
+  if (state.corrected) parts.push("Corrected");
+  if (state.emailSent) parts.push("Submitted ✓");
+  else if (state.submitted) parts.push("Submitted (email not sent)");
+  pill.textContent = parts.length ? parts.join(" · ") : "In progress";
+  pill.classList.toggle("ok", parts.length > 0);
+  $("submitBtn").textContent = state.emailSent ? "Submitted ✓" : "Submit Exam";
+  $("submitBtn").className = "tool-btn " + (state.emailSent ? "success" : "primary");
+  $("submitBtn").disabled = state.emailSent;
+  $("correctBtn").textContent = state.corrected ? "View Results" : "Correct Exam";
+  const fb = $("freezeBtn");
+  fb.textContent = state.frozen ? "▶ Resume Time" : "❄ Freeze Time";
+  fb.classList.toggle("frozen", !!state.frozen);
+  fb.disabled = isLocked();
+}
+
+function renderBottom() {
+  const m = state.currentModule, i = state.currentIndex[m], n = byModule(m).length;
+  $("navBtn").textContent = "Question " + (i + 1) + " of " + n + " ▲";
+  $("studentLabel").textContent = state.studentName || "";
+  $("backBtn").disabled = (m === 1 && i === 0);
+}
+
+function sprDirections() {
+  return `<aside class="spr-dir">
+    <h3>Student-produced response directions</h3>
+    <ul>
+      <li>If you find <b>more than one correct answer</b>, enter only one answer.</li>
+      <li>You can enter up to <b>5 characters</b> for a positive answer and up to <b>6 characters</b> (including the negative sign) for a negative answer.</li>
+      <li>If your answer is a <b>fraction</b> that doesn't fit in the space, enter the decimal equivalent.</li>
+      <li>If your answer is a <b>decimal</b> that doesn't fit, enter it by truncating or rounding at the fourth digit.</li>
+      <li>If your answer is a <b>mixed number</b> (such as 3½), enter it as an improper fraction (7/2) or its decimal equivalent (3.5).</li>
+      <li>Don't enter <b>symbols</b> such as a percent sign, comma, or dollar sign.</li>
+    </ul>
+    <table class="ex-table"><thead><tr><th>Answer</th><th>Acceptable ways to enter</th><th>Unacceptable</th></tr></thead>
+    <tbody><tr><td>3.5</td><td>3.5 &nbsp; 3.50 &nbsp; 7/2</td><td>31/2 &nbsp; 3 1/2</td></tr>
+    <tr><td>2/3</td><td>2/3 &nbsp; .6666 &nbsp; .6667 &nbsp; 0.666 &nbsp; 0.667</td><td>0.66 &nbsp; .66 &nbsp; 0.67 &nbsp; .67</td></tr>
+    <tr><td>−1/3</td><td>−1/3 &nbsp; −.3333 &nbsp; −0.333</td><td>−.33 &nbsp; −0.33</td></tr></tbody></table>
+  </aside>`;
+}
+
+function flagSvg(on) {
+  return `<svg class="flag-icon" viewBox="0 0 14 16"><path d="M2 1v14" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 1.5h9l-2.2 3 2.2 3h-9z" fill="${on ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.3"/></svg>`;
+}
+
+function renderQuestion() {
+  const q = currentQ();
+  const area = $("questionArea");
+  const locked = isLocked();
+  const corrected = state.corrected;
+  const ans = state.answers[q.id];
+  const elimOn = !!state.eliminatorOn[q.id] && !locked;
+  const elim = state.eliminated[q.id] || [];
+  const running = !!qt(q.id).start;
+  const hintLevel = state.hintLevel[q.id] || 0;
+  const hintOpen = !!state.hintOpen[q.id];
+
+  let body = "";
+  if (q.type === "mcq") {
+    body = `<div class="choices">` + q.choices.map((c, i) => {
+      const L = LETTERS[i];
+      const isElim = elim.includes(L);
+      let cls = "choice";
+      let tag = "";
+      if (corrected) {
+        if (L === q.correctAnswer) { cls += " correct"; tag = `<span class="tag g">Correct answer</span>`; }
+        if (ans === L && L !== q.correctAnswer) { cls += " wrong"; tag = `<span class="tag r">Your answer</span>`; }
+        if (ans === L && L === q.correctAnswer) tag = `<span class="tag g">Your answer ✓</span>`;
+      } else {
+        if (ans === L) cls += " selected";
+        if (isElim) cls += " eliminated";
+      }
+      let elimCtl = "";
+      if (elimOn) {
+        elimCtl = isElim
+          ? `<button class="elim-undo" data-undo="${L}" aria-label="Undo eliminate ${L}">Undo</button>`
+          : `<button class="elim-btn" data-elim="${L}" aria-label="Eliminate choice ${L}">${L}</button>`;
+      }
+      return `<div class="choice-row"><button class="${cls}" data-choice="${L}" ${locked || isElim ? "disabled" : ""}>
+        <span class="letter">${L}</span><span class="ctext">${c}</span>${tag}</button>${elimCtl}</div>`;
+    }).join("") + `</div>`;
+  } else {
+    const val = ans || "";
+    let cls = "spr-input";
+    if (corrected && hasAnswer(q)) cls += isCorrect(q, val) ? " correct" : " wrong";
+    body = `<input class="${cls}" id="sprInput" type="text" inputmode="decimal" autocomplete="off" spellcheck="false"
+              maxlength="${val.startsWith("-") ? 6 : 5}" value="${esc(val)}" ${locked ? "disabled" : ""} aria-label="Your answer">
+            <div class="preview" id="sprPreview"></div>`;
+  }
+
+  // hints
+  let hintHtml = "";
+  if (hintOpen) {
+    hintHtml = `<div class="hint-box">`;
+    if (hintLevel === 0) hintHtml += `<div class="hint" style="color:var(--muted)">Hints are revealed one at a time.</div>`;
+    for (let i = 0; i < hintLevel; i++) hintHtml += `<div class="hint"><b>Hint ${i + 1}:</b> ${q.hints[i]}</div>`;
+    if (hintLevel < q.hints.length) hintHtml += `<button class="small-btn" id="nextHintBtn">${hintLevel === 0 ? "Reveal Hint 1" : "Reveal Hint 2"}</button>`;
+    else hintHtml += `<div style="font-size:13px;color:var(--muted)">All hints revealed.</div>`;
+    hintHtml += `</div>`;
+  }
+
+  // review (after correction)
+  let reviewHtml = "";
+  if (corrected) {
+    const st = statusOf(q);
+    reviewHtml = `<div class="review-box"><span class="status-badge ${st}">${st === "correct" ? "✓ Correct" : st === "wrong" ? "✗ Incorrect" : "Not answered"}</span>`;
+    if (q.type === "spr") {
+      reviewHtml += `<div>Your answer: ${hasAnswer(q) ? `<span class="${st === "correct" ? "ans-g" : "ans-r"}">${esc(ans)}</span>` : "<i>none</i>"}
+        &nbsp;|&nbsp; Accepted answer(s): <span class="ans-g">${esc(q.acceptedAnswers.join(", "))}</span></div>`;
+    } else if (st === "unanswered") {
+      reviewHtml += `<div>Correct answer: <span class="ans-g">${q.correctAnswer}</span></div>`;
+    }
+    reviewHtml += `<div style="margin-top:8px"><b>Explanation:</b> ${q.solution}</div>
+      <div style="margin-top:6px;font-size:13px;color:var(--muted)">${esc(q.domain)} · ${esc(q.skill)} · Time: ${fmt(qElapsed(q.id))} · Hints used: ${hintLevel}${hasAnswer(q) && state.lateAnswers[q.id] ? " · ⏰ Answered after time" : ""}</div></div>`;
+  }
+
+  area.innerHTML = (corrected ? reviewNavHtml(q) : "") + `
+    <div class="q-wrap ${q.type === "spr" || q.passage ? "spr" : ""}">
+      ${q.passage ? `<aside class="spr-dir passage">${q.passage}</aside>` : q.type === "spr" ? sprDirections() : ""}
+      <section class="q-main">
+        <div class="q-head">
+          <span class="q-num">${q.number}</span>
+          <button class="flag-btn ${state.marked[q.id] ? "on" : ""}" id="flagBtn">${flagSvg(!!state.marked[q.id])} Mark for Review</button>
+          ${q.hints && q.hints.length ? `<button class="hint-btn ${hintOpen ? "on" : ""}" id="hintBtn">💡 ${hintOpen ? "Hide Hint" : "Show Hint"}</button>` : ""}
+          <button class="qtimer ${timerClass(q)}" id="timerBtn" ${locked || state.frozen ? "disabled" : ""}
+            title="${locked ? "Timer locked" : state.frozen ? "Time is frozen" : "Time this question (shortcut: T)"}">${timerInner(q)}</button>
+          <span class="late-badge" id="lateBadge" title="This answer was given after the module time ran out" ${hasAnswer(q) && state.lateAnswers[q.id] ? "" : "hidden"}>⏰ Answered after time</span>
+          <span class="spacer"></span>
+          ${q.type === "mcq" && !locked ? `<button class="abc-btn ${elimOn ? "on" : ""}" id="abcBtn" title="Cross out answer choices">ABC</button>` : ""}
+        </div>
+        <div class="q-text">${q.question}</div>
+        ${body}
+        ${hintHtml}
+        ${reviewHtml}
+      </section>
+    </div>`;
+
+  if (q.type === "spr") updatePreview();
+  typeset(area);
+  bindQuestionEvents(q);
+  if (corrected) bindReviewNav();
+}
+
+/* ---------- Review navigation (after correction) ---------- */
+const ORDER = () => [...byModule(1), ...byModule(2)];
+function reviewNavHtml(q) {
+  const cls = { correct: "c", wrong: "w", unanswered: "u" };
+  const row = (m) => `<div class="rv-row"><span class="rv-m">M${m}</span>${byModule(m).map(x => {
+    const st = statusOf(x), late = hasAnswer(x) && state.lateAnswers[x.id];
+    return `<button class="rv-chip ${cls[st]} ${x.id === q.id ? "cur" : ""} ${late ? "late" : ""}" data-rv="${x.id}"
+      title="Module ${m} Q${x.number}: ${statusLabel(st)}${late ? " (answered after time)" : ""}">${x.number}</button>`;
+  }).join("")}</div>`;
+  const st = statusOf(q);
+  const mistakes = ORDER().filter(x => statusOf(x) !== "correct").length;
+  return `<div class="review-nav" id="reviewNav">${row(1)}${row(2)}
+    <div class="rv-actions">
+      <button class="small-btn" id="prevMistake" ${mistakes ? "" : "disabled"}>← Previous mistake</button>
+      <span class="res-${st}">Module ${q.module} · Q${q.number} · ${statusLabel(st)}</span>
+      <button class="small-btn" id="nextMistake" ${mistakes ? "" : "disabled"}>Next mistake →</button>
+      <label><input type="checkbox" id="onlyMistakes" ${state.reviewOnlyMistakes ? "checked" : ""}> Back / Next skip correct answers</label>
+    </div>
+    <div class="rv-tip">Click any number to jump to it · use the ← → arrow keys to move · a yellow dot means answered after time</div>
+  </div>`;
+}
+function stepTo(dir, onlyMistakes) {
+  const list = ORDER(), cur = currentQ();
+  let i = list.findIndex(x => x.id === cur.id);
+  while (true) {
+    i += dir;
+    if (i < 0 || i >= list.length) break;
+    if (!onlyMistakes || statusOf(list[i]) !== "correct") { goTo(list[i].module, list[i].number - 1); return true; }
+  }
+  toast(onlyMistakes ? (dir > 0 ? "No more mistakes after this question." : "No mistakes before this question.")
+                     : (dir > 0 ? "This is the last question." : "This is the first question."), 2500);
+  return false;
+}
+function bindReviewNav() {
+  document.querySelectorAll("[data-rv]").forEach(b => b.onclick = () => { const x = findQ(b.dataset.rv); goTo(x.module, x.number - 1); });
+  const p = $("prevMistake"), n = $("nextMistake"), o = $("onlyMistakes");
+  if (p) p.onclick = () => stepTo(-1, true);
+  if (n) n.onclick = () => stepTo(1, true);
+  if (o) o.onchange = () => { state.reviewOnlyMistakes = o.checked; saveState(); };
+}
+
+function updatePreview() {
+  const inp = $("sprInput"), pv = $("sprPreview");
+  if (!inp || !pv) return;
+  const v = inp.value.trim();
+  if (!v) { pv.innerHTML = ""; return; }
+  let tex = v.replace(/-/g, "-");
+  const m = v.match(/^(-?)(.+)\/(.+)$/);
+  if (m) tex = `${m[1]}\\dfrac{${m[2]}}{${m[3]}}`;
+  let html = esc(v);
+  if (window.katex) { try { html = katex.renderToString(tex, { throwOnError: false }); } catch (e) {} }
+  const valid = !isNaN(parseNum(v));
+  pv.innerHTML = `<b>Answer Preview:</b><span class="pv">${html}</span>${valid ? "" : ` <span style="color:var(--red);font-size:13px;margin-left:8px">Not a valid number yet</span>`}`;
+}
+
+function renderResults() {
+  const box = $("results");
+  if (!state.corrected) { box.innerHTML = ""; return; }
+  const s = buildStats();
+  const pct = Math.round(s.total / s.count * 100);
+  const rowsHtml = s.rows.map(r => `<tr class="clickable" data-goto="${r.q.id}">
+      <td>M${r.q.module} Q${r.q.number}</td><td>${esc(r.q.domain)}</td><td>${r.q.type.toUpperCase()}</td>
+      <td class="res-${r.status}">${statusLabel(r.status)}</td><td>${esc(r.answer)}</td><td>${esc(correctDisplay(r.q))}</td>
+      <td>${fmt(r.time)}</td><td>${r.hints}</td><td>${r.late ? "⏰ After time" : (r.status === "unanswered" ? "—" : "On time")}</td></tr>`).join("");
+  box.innerHTML = `<div class="results">
+    <div class="results-head"><h2>Your Results</h2><span class="big-score">${s.total} / ${s.count}</span>
+      <span style="color:var(--muted)">(${pct}%)</span><span class="spacer"></span>
+      <button class="small-btn" id="toggleResults">${state.resultsOpen ? "Hide details" : "Show details"}</button></div>
+    ${state.resultsOpen ? `
+    <div class="stat-grid">
+      ${s.perModule.map(pm => `<div class="stat"><div class="k">Module ${pm.m}</div><div class="v">${pm.correct} / ${pm.total}</div><div style="font-size:12px;color:var(--muted)">Module time used: ${fmt(pm.time)}</div></div>`).join("")}
+      <div class="stat"><div class="k">Score within time</div><div class="v">${s.onTime} / ${s.count}</div><div style="font-size:12px;color:var(--muted)">Answered after time: ${s.lateCount}</div></div>
+      <div class="stat"><div class="k">Time on questions</div><div class="v">${fmt(s.totalTime)}</div></div>
+      <div class="stat"><div class="k">Hints used</div><div class="v">${s.hintsUsed}</div><div style="font-size:12px;color:var(--muted)">Correct without hints: ${s.correctNoHint}</div></div>
+    </div>
+    <div class="table-scroll"><table class="rtable"><thead><tr><th>Domain</th><th>Correct</th><th>%</th><th>Avg time / question</th><th>Hints</th></tr></thead><tbody>
+      ${s.perDomain.map(d => `<tr><td>${esc(d.d)}</td><td>${d.correct} / ${d.total}</td><td>${d.pct}%</td><td>${fmt(d.avg)}</td><td>${d.hints}</td></tr>`).join("")}
+    </tbody></table></div>
+    <details><summary>Per-question breakdown (click a row to open that question)</summary>
+      <div class="table-scroll"><table class="rtable"><thead><tr><th>Q</th><th>Domain</th><th>Type</th><th>Result</th><th>Your answer</th><th>Correct</th><th>Time</th><th>Hints</th><th>Timing</th></tr></thead>
+      <tbody>${rowsHtml}</tbody></table></div></details>` : ""}
+  </div>`;
+  const tg = $("toggleResults");
+  if (tg) tg.onclick = () => { state.resultsOpen = !state.resultsOpen; saveState(); renderResults(); };
+  box.querySelectorAll("[data-goto]").forEach(tr => tr.onclick = () => {
+    const q = findQ(tr.dataset.goto); goTo(q.module, q.number - 1);
+  });
+}
+
+/* =========================================================
+   8. QUESTION EVENTS
+   ========================================================= */
+function bindQuestionEvents(q) {
+  $("flagBtn").onclick = () => { state.marked[q.id] = !state.marked[q.id]; saveState(); renderQuestion(); };
+  if ($("hintBtn")) $("hintBtn").onclick = () => {
+    state.hintOpen[q.id] = !state.hintOpen[q.id];
+    if (state.hintOpen[q.id] && !state.hintLevel[q.id]) state.hintLevel[q.id] = 1; // first open reveals Hint 1
+    saveState(); renderQuestion();
+  };
+  const nh = $("nextHintBtn");
+  if (nh) nh.onclick = () => { state.hintLevel[q.id] = Math.min(2, (state.hintLevel[q.id] || 0) + 1); saveState(); renderQuestion(); };
+
+  const abc = $("abcBtn");
+  if (abc) abc.onclick = () => { state.eliminatorOn[q.id] = !state.eliminatorOn[q.id]; saveState(); renderQuestion(); };
+
+  $("timerBtn").onclick = () => {
+    if (isLocked()) return;
+    if (qt(q.id).start) stopQ(q.id); else startQ(q.id);
+    saveState(); renderQuestion();
+  };
+
+  document.querySelectorAll("[data-choice]").forEach(btn => btn.onclick = () => {
+    if (isLocked()) return;
+    const L = btn.dataset.choice;
+    if ((state.eliminated[q.id] || []).includes(L)) return;
+    state.answers[q.id] = L;
+    markTiming(q);               // flag answers given after the module time ran out
+    stopQ(q.id);                 // answering stops the stopwatch
+    saveState(); renderQuestion();
+  });
+  document.querySelectorAll("[data-elim]").forEach(btn => btn.onclick = () => {
+    const L = btn.dataset.elim;
+    const arr = state.eliminated[q.id] || (state.eliminated[q.id] = []);
+    if (!arr.includes(L)) arr.push(L);
+    if (state.answers[q.id] === L) { delete state.answers[q.id]; markTiming(q); } // crossing out the selected choice clears it
+    saveState(); renderQuestion();
+  });
+  document.querySelectorAll("[data-undo]").forEach(btn => btn.onclick = () => {
+    state.eliminated[q.id] = (state.eliminated[q.id] || []).filter(x => x !== btn.dataset.undo);
+    saveState(); renderQuestion();
+  });
+
+  const inp = $("sprInput");
+  if (inp) {
+    inp.oninput = () => {
+      let v = inp.value.replace(/[^0-9.\/-]/g, "");
+      v = v.replace(/(?!^)-/g, "");                 // minus only at the start
+      const parts = v.split("/"); if (parts.length > 2) v = parts[0] + "/" + parts.slice(1).join("");
+      const max = v.startsWith("-") ? 6 : 5;
+      v = v.slice(0, max);
+      inp.maxLength = max;
+      if (inp.value !== v) inp.value = v;
+      state.answers[q.id] = v;
+      markTiming(q);
+      const lb = $("lateBadge"); if (lb) lb.hidden = !(hasAnswer(q) && state.lateAnswers[q.id]);
+      if (v.length) stopQ(q.id);                    // typing an answer stops the stopwatch
+      saveState(); updatePreview(); refreshTimerUi(q);
+    };
+  }
+}
+function timerClass(q) {
+  const running = !!qt(q.id).start;
+  return running ? "running" : (qElapsed(q.id) === 0 && !isLocked() && !state.frozen && !hasAnswer(q) ? "idle" : "");
+}
+function timerInner(q) {
+  const running = !!qt(q.id).start, el = qElapsed(q.id);
+  const icon = running ? '<span class="qt-dot"></span>' : "⏱";
+  const label = running ? "Stop" : (el > 0 ? "Resume" : "Start timer");
+  return `${icon}<span>${label}</span>${running ? "" : "<kbd>T</kbd>"}<span class="qt-clock" id="qClock">${fmt(el)}</span>`;
+}
+function refreshTimerUi(q) {
+  const b = $("timerBtn"); if (!b) return;
+  b.className = "qtimer " + timerClass(q);
+  b.innerHTML = timerInner(q);
+}
+
+/* =========================================================
+   9. NAVIGATION
+   ========================================================= */
+function goTo(m, idx) {
+  const n = byModule(m).length;
+  idx = Math.max(0, Math.min(n - 1, idx));
+  stopAllQ();                                  // leaving a question pauses its stopwatch
+  if (m !== state.currentModule) { pauseModule(state.currentModule); state.currentModule = m; startModule(m); }
+  state.currentIndex[m] = idx;
+  saveState(); render();
+  const main = $("main");
+  if (state.corrected) {
+    // keep the review bar in view instead of jumping back to the results panel
+    const top = $("questionArea").getBoundingClientRect().top - main.getBoundingClientRect().top + main.scrollTop - 8;
+    main.scrollTop = Math.max(0, top);
+  } else main.scrollTop = 0;
+}
+function next() {
+  if (state.corrected) { stepTo(1, state.reviewOnlyMistakes); return; }
+  const m = state.currentModule, i = state.currentIndex[m], n = byModule(m).length;
+  if (i < n - 1) goTo(m, i + 1);
+  else if (m === 1) goTo(2, 0);
+  else openNavigator();
+}
+function back() {
+  if (state.corrected) { stepTo(-1, state.reviewOnlyMistakes); return; }
+  const m = state.currentModule, i = state.currentIndex[m];
+  if (i > 0) goTo(m, i - 1);
+  else if (m === 2) goTo(1, byModule(1).length - 1);
+}
+
+/* =========================================================
+   10. MODALS
+   ========================================================= */
+function openModal(html, wide = false, dismissable = true) {
+  $("modal").className = "modal" + (wide ? " wide" : "");
+  $("modal").innerHTML = html;
+  $("overlay").classList.add("open");
+  $("overlay").dataset.dismiss = dismissable ? "1" : "0";
+  $("modal").querySelectorAll("[data-close]").forEach(b => b.onclick = closeModal);
+  typeset($("modal"));
+}
+function closeModal() { $("overlay").classList.remove("open", "lock"); $("modal").innerHTML = ""; }
+/* ---------- Password gate (only a SHA-256 hash is stored) ---------- */
+const PASSWORD_HASH = "806d3d5697b651f31bc592e5fa0fffb8e936cbc99f13242025e383bdc0474519";
+function sha256Hex(ascii) {
+  function rr(v, a) { return (v >>> a) | (v << (32 - a)); }
+  const mp = Math.pow, maxWord = mp(2, 32); let result = "", i, j;
+  const words = [], bitLen = ascii.length * 8, k = [], isComposite = {};
+  let hash = [], primeCounter = 0;
+  for (let c = 2; primeCounter < 64; c++) {
+    if (!isComposite[c]) { for (i = 0; i < 313; i += c) isComposite[i] = c; hash[primeCounter] = (mp(c, .5) * maxWord) | 0; k[primeCounter++] = (mp(c, 1 / 3) * maxWord) | 0; }
+  }
+  hash = hash.slice(0, 8);
+  ascii += "\x80";
+  while (ascii.length % 64 - 56) ascii += "\x00";
+  for (i = 0; i < ascii.length; i++) { j = ascii.charCodeAt(i); if (j >> 8) return ""; words[i >> 2] |= j << ((3 - i) % 4) * 8; }
+  words[words.length] = (bitLen / maxWord) | 0; words[words.length] = bitLen;
+  for (j = 0; j < words.length;) {
+    const w = words.slice(j, j += 16), old = hash; hash = hash.slice(0, 8);
+    for (i = 0; i < 64; i++) {
+      const w15 = w[i - 15], w2 = w[i - 2], a = hash[0], e = hash[4];
+      const t1 = hash[7] + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25)) + ((e & hash[5]) ^ ((~e) & hash[6])) + k[i]
+        + (w[i] = (i < 16) ? w[i] : (w[i - 16] + (rr(w15, 7) ^ rr(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rr(w2, 17) ^ rr(w2, 19) ^ (w2 >>> 10))) | 0);
+      const t2 = (rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+      hash = [(t1 + t2) | 0].concat(hash); hash[4] = (hash[4] + t1) | 0;
+    }
+    for (i = 0; i < 8; i++) hash[i] = (hash[i] + old[i]) | 0;
+  }
+  for (i = 0; i < 8; i++) for (j = 3; j + 1; j--) { const b = (hash[i] >> (j * 8)) & 255; result += (b < 16 ? "0" : "") + b.toString(16); }
+  return result;
+}
+
+const head = (title, closable = true) => `<div class="modal-head"><h3>${title}</h3>${closable ? `<button class="x-btn" data-close aria-label="Close">×</button>` : ""}</div>`;
+
+function openPasswordModal() {
+  openModal(head("🔒 Password required", false) + `<div class="modal-body">
+    <p>This test is protected. Enter the password your teacher gave you to begin.</p>
+    <input class="name-input" id="pwInput" type="password" placeholder="Password" autocomplete="off" spellcheck="false">
+    <label style="display:flex;align-items:center;gap:6px;margin-top:8px;font-size:13px;color:var(--muted)"><input type="checkbox" id="pwShow"> Show password</label>
+    <div id="pwErr"></div></div>
+    <div class="modal-foot"><button class="tool-btn primary" id="pwBtn">Unlock</button></div>`, false, false);
+  $("overlay").classList.add("lock");
+  const go = () => {
+    if (sha256Hex($("pwInput").value.trim()) === PASSWORD_HASH) {
+      state.unlocked = true; saveState(); closeModal(); openNameModal();
+    } else {
+      $("pwErr").innerHTML = `<div class="msg err">Incorrect password. Please try again.</div>`;
+      $("pwInput").select();
+    }
+  };
+  $("pwBtn").onclick = go;
+  $("pwInput").onkeydown = (e) => { if (e.key === "Enter") go(); };
+  $("pwShow").onchange = (e) => { $("pwInput").type = e.target.checked ? "text" : "password"; };
+  setTimeout(() => $("pwInput") && $("pwInput").focus(), 50);
+}
+/* ---------- Email notification when the student starts ---------- */
+async function notifyStart() {
+  if (state.startNotified || !state.studentName) return;
+  const when = new Date(state.startedAt || Date.now()).toLocaleString();
+  const html = `<div style="font-family:Arial,sans-serif;font-size:14px"><h2 style="color:#1a73a8">Hard test started</h2>
+    <p><b>${esc(state.studentName)}</b> entered the password and started the <b>SAT Reading &amp; Writing Hard Test: Craft &amp; Structure + Information &amp; Ideas</b>.</p>
+    <p><b>Started:</b> ${esc(when)}<br><b>Time limit:</b> 2 modules × 15 questions, 17.5 minutes each (35 minutes)</p>
+    <p>You will receive the full report when the student submits.</p></div>`;
+  try {
+    if (!window.emailjs) return;
+    await emailjs.send(EMAILJS_CONFIG.serviceId, EMAILJS_CONFIG.templateId, {
+      to_email: RECIPIENT_EMAIL, student_name: state.studentName, submit_date: when,
+      score: "STARTED (not submitted yet)", total_time: "—",
+      report: state.studentName + " started the SAT Reading & Writing Hard Test at " + when + ".",
+      report_html: html });
+    state.startNotified = true; saveState();
+  } catch (e) { /* silent: retried on next page load */ }
+}
+function openNameModal() {
+  openModal(head("Welcome to Amro Academy", false) + `<div class="modal-body">
+    <p>This is a <b>hard Reading and Writing test</b> on <b>Craft and Structure</b> and <b>Information and Ideas</b>: <b>2 modules × 15 questions</b>, at the level of the hardest SAT questions. Module 2 is harder than Module 1.
+    Each module has a 17.5-minute timer (35 minutes in total). Your progress is saved automatically, even if you refresh the page.</p>
+    <label for="nameInput"><b>Enter your full name to begin:</b></label>
+    <input class="name-input" id="nameInput" placeholder="Your name" maxlength="60">
+    <div id="nameErr"></div></div>
+    <div class="modal-foot"><button class="tool-btn primary" id="startBtn">Start Exam</button></div>`, false, false);
+  const go = () => {
+    const v = $("nameInput").value.trim();
+    if (v.length < 2) { $("nameErr").innerHTML = `<div class="msg err">Please enter your name.</div>`; return; }
+    state.studentName = v; state.startedAt = new Date().toISOString(); startModule(state.currentModule); saveState(); closeModal(); render(); notifyStart();
+  };
+  $("startBtn").onclick = go;
+  $("nameInput").onkeydown = (e) => { if (e.key === "Enter") go(); };
+  setTimeout(() => $("nameInput") && $("nameInput").focus(), 50);
+}
+
+function openNavigator() {
+  const m = state.currentModule;
+  const cells = byModule(m).map((q, i) => {
+    let cls = "nav-cell";
+    if (state.corrected) cls += " " + ({ correct: "c", wrong: "w", unanswered: "u" }[statusOf(q)]);
+    else if (hasAnswer(q)) cls += " answered";
+    if (state.marked[q.id]) cls += " flagged";
+    if (hasAnswer(q) && state.lateAnswers[q.id]) cls += " late";
+    if (i === state.currentIndex[m]) cls += " current";
+    return `<button class="${cls}" data-jump="${i}">${q.number}</button>`;
+  }).join("");
+  const legend = state.corrected
+    ? `<span><i class="lg" style="background:var(--green)"></i>Correct</span><span><i class="lg" style="background:var(--red)"></i>Wrong</span><span><i class="lg" style="background:#fef7e0;border:2px solid var(--amber)"></i>Unanswered</span><span><i class="lg" style="background:#b3261e;clip-path:polygon(0 0,100% 30%,0 60%)"></i>For Review</span>`
+    : `<span><i class="lg" style="outline:2px solid #111"></i>Current</span><span><i class="lg" style="border:2px dashed #555"></i>Unanswered</span><span><i class="lg" style="background:var(--sky-dark)"></i>Answered</span><span><i class="lg" style="background:#b3261e;clip-path:polygon(0 0,100% 30%,0 60%)"></i>For Review</span>`;
+  openModal(head("Section 1, Module " + m + ": Reading and Writing Questions") + `<div class="modal-body">
+    <div class="legend">${legend}<span>⏰ Answered after time</span></div>
+    <div class="nav-grid">${cells}</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="small-btn" data-mod="1" ${m === 1 ? "disabled" : ""}>Go to Module 1</button>
+      <button class="small-btn" data-mod="2" ${m === 2 ? "disabled" : ""}>Go to Module 2</button>
+    </div></div>`);
+  $("modal").querySelectorAll("[data-jump]").forEach(b => b.onclick = () => { closeModal(); goTo(m, Number(b.dataset.jump)); });
+  $("modal").querySelectorAll("[data-mod]").forEach(b => b.onclick = () => { goTo(Number(b.dataset.mod), state.currentIndex[Number(b.dataset.mod)]); openNavigator(); });
+}
+
+function openReference() {
+  const items = [
+    ["Circle", String.raw`\(A=\pi r^2\) &nbsp; \(C=2\pi r\)`],
+    ["Rectangle", String.raw`\(A=\ell w\)`],
+    ["Triangle", String.raw`\(A=\tfrac12 bh\)`],
+    ["Pythagorean theorem", String.raw`\(c^2=a^2+b^2\)`],
+    ["Special right triangles", String.raw`30°-60°-90°: \(x,\ x\sqrt3,\ 2x\)<br>45°-45°-90°: \(s,\ s,\ s\sqrt2\)`],
+    ["Rectangular prism", String.raw`\(V=\ell wh\)`],
+    ["Cylinder", String.raw`\(V=\pi r^2h\)`],
+    ["Sphere", String.raw`\(V=\tfrac43\pi r^3\)`],
+    ["Cone", String.raw`\(V=\tfrac13\pi r^2h\)`],
+    ["Pyramid", String.raw`\(V=\tfrac13\ell wh\)`]
+  ];
+  openModal(head("Reference Sheet") + `<div class="modal-body"><div class="ref-grid">
+    ${items.map(([t, f]) => `<div class="ref-item"><b>${t}</b>${f}</div>`).join("")}</div>
+    <ul style="margin-top:14px">
+      <li>The number of degrees of arc in a circle is 360.</li>
+      <li>The number of radians of arc in a circle is \(2\pi\).</li>
+      <li>The sum of the measures in degrees of the angles of a triangle is 180.</li>
+    </ul></div>`, true);
+}
+
+function openDirections() {
+  openModal(head("Directions") + `<div class="modal-body">
+    <p>The questions in this section address a number of important reading and writing skills. Each question includes one or more passages, which may include a table.
+    Read each passage and question carefully, and then choose the best answer to the question based on the passage(s).</p>
+    <p>All questions are multiple-choice with four answer choices, and each has a single best answer. Use the <b>ABC</b> tool to cross out choices.</p>
+    <p><b>Practice tools:</b> the <b>⏱ timer at the top of each question</b> (shortcut: <b>T</b>) stops automatically when you answer; <i>❄ Freeze Time</i> pauses all timers. When a module's time runs out you can keep answering, but those answers are marked as <b>answered after time</b>.
+    Use <i>Submit Exam</i> to send your report to your teacher, and <i>Correct Exam</i> to see your score and solutions.</p></div>`);
+}
+
+function confirmModal(title, text, okLabel, onOk, danger = false) {
+  openModal(head(title) + `<div class="modal-body"><p>${text}</p></div>
+    <div class="modal-foot"><button class="tool-btn" data-close>Cancel</button>
+    <button class="tool-btn ${danger ? "danger" : "primary"}" id="okBtn">${okLabel}</button></div>`);
+  $("okBtn").onclick = () => { closeModal(); onOk(); };
+}
+
+/* =========================================================
+   11. RESET
+   ========================================================= */
+/* =========================================================
+   FREEZE TIME
+   ========================================================= */
+function toggleFreeze() {
+  if (isLocked()) return;
+  if (state.frozen) { state.frozen = false; startModule(state.currentModule); toast("Time resumed.", 2500); }
+  else { stopAllTimers(); state.frozen = true; toast("Time frozen. The module timer and question stopwatch are paused.", 3500); }
+  saveState(); render();
+}
+
+function resetExam() {
+  confirmModal("Reset Exam", "Are you sure? All answers and times will be erased.", "Yes, reset everything", () => {
+    localStorage.removeItem(STORAGE_KEY);
+    state = freshState();
+    sending = false;
+    saveState(); render(); openPasswordModal();
+  }, true);
+}
+
+/* =========================================================
+   12. CORRECTION
+   ========================================================= */
+function correctExam() {
+  if (state.corrected) { state.resultsOpen = true; saveState(); renderResults(); $("main").scrollTop = 0; return; }
+  confirmModal("Correct Exam", "This will calculate your score, show correct answers in green and wrong answers in red, and <b>lock your answers</b>. Continue?", "Correct now", () => {
+    stopAllTimers();
+    state.corrected = true; state.correctedAt = new Date().toISOString(); state.resultsOpen = true;
+    saveState(); render(); $("main").scrollTop = 0;
+    const s = buildStats();
+    toast("Score: " + s.total + " / " + s.count);
+  });
+}
+
+/* =========================================================
+   13. REPORT + EMAILJS
+   ========================================================= */
+const RW_CURVE = [[0,200],[10,330],[20,450],[30,560],[35,610],[40,660],[45,710],[48,740],[50,760],[52,780],[54,800]];
+function estimateRW(raw) {
+  for (let i = 1; i < RW_CURVE.length; i++) { const [x0, y0] = RW_CURVE[i - 1], [x1, y1] = RW_CURVE[i];
+    if (raw <= x1) return Math.round((y0 + (raw - x0) * (y1 - y0) / (x1 - x0)) / 10) * 10; }
+  return 800;
+}
+function buildReport() {
+  const s = buildStats();
+  const date = new Date().toLocaleString();
+  const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+  const mistakes = s.rows.filter(r => r.status !== "correct");
+
+  let t = "";
+  t += "AMRO ACADEMY – SAT READING & WRITING HARD TEST REPORT\n";
+  t += "========================================\n";
+  t += "Student: " + state.studentName + "\n";
+  t += "Date: " + date + "\n";
+  t += "Total score: " + s.total + "/" + s.count + " (" + pct(s.total, s.count) + "%)\n";
+  t += "Estimated level on these 2 domains: " + estimateRW(Math.round(s.onTime * 54 / 30)) + " / 800 (scaled from 30 hard questions; estimate only)\n";
+  s.perModule.forEach(pm => { t += "Module " + pm.m + ": " + pm.correct + "/" + pm.total + " (module time used " + fmt(pm.time) + ")\n"; });
+  t += "Total time on questions (stopwatch): " + fmt(s.totalTime) + "\n";
+  t += "Hints used: " + s.hintsUsed + " | Correct without hints: " + s.correctNoHint + "\n";
+  t += "Score within time limit: " + s.onTime + "/" + s.count + " | Answered after time: " + s.lateCount + "\n\n";
+  t += "SCORE BY DOMAIN\n";
+  s.perDomain.forEach(d => { t += "- " + d.d + ": " + d.correct + "/" + d.total + " (" + d.pct + "%) | avg time " + fmt(d.avg) + " | hints " + d.hints + "\n"; });
+  t += "\nMISTAKES & UNANSWERED (" + mistakes.length + ")\n";
+  if (!mistakes.length) t += "None — perfect score!\n";
+  mistakes.forEach(r => {
+    t += "- Module " + r.q.module + " Q" + r.q.number + " | " + r.q.domain + " – " + r.q.skill +
+      " | Student: " + (r.status === "unanswered" ? "(no answer)" : r.answer) + " | Correct: " + correctDisplay(r.q) +
+      " | Time: " + fmt(r.time) + " | Hints: " + r.hints + (r.late ? " | AFTER TIME" : "") + "\n";
+  });
+  t += "\nPER-QUESTION TABLE\n";
+  s.rows.forEach(r => {
+    t += "M" + r.q.module + " Q" + r.q.number + " | " + r.q.domain + " | " + r.q.type.toUpperCase() + " | " +
+      statusLabel(r.status) + " | " + fmt(r.time) + " | Hints: " + r.hints + (r.late ? " | AFTER TIME" : "") + "\n";
+  });
+
+  // Compact HTML (EmailJS caps all variables at 50 KB, so no per-cell inline styles)
+  const color = { correct: "#1e8e3e", wrong: "#c5221f", unanswered: "#b06000" };
+  const res = (st) => `<font color="${color[st]}"><b>${statusLabel(st)}</b></font>`;
+  const tbl = (heads, rows) => `<table border="1" cellpadding="5" cellspacing="0" style="border-collapse:collapse;font:13px Arial;margin:6px 0 16px"><tr bgcolor="#e8f6fc"><th>${heads.join("</th><th>")}</th></tr>${rows.join("")}</table>`;
+  const timing = (r) => r.late ? `<font color="#b06000"><b>After time</b></font>` : (r.status === "unanswered" ? "—" : "On time");
+  const tr = (cells) => `<tr><td>${cells.join("</td><td>")}</td></tr>`;
+  let h = `<div style="font:14px Arial">`;
+  h += `<h2 style="color:#1d6a96">Amro Academy – SAT Reading &amp; Writing Hard Test: Craft &amp; Structure + Information &amp; Ideas Report</h2>`;
+  h += `<p><b>Student:</b> ${esc(state.studentName)}<br><b>Date:</b> ${esc(date)}<br><b>Total score:</b> ${s.total}/${s.count} (${pct(s.total, s.count)}%)<br><b>Estimated SAT Reading &amp; Writing score:</b> ${estimateRW(s.onTime)} / 800 <i>(answers given within time; estimate only)</i><br>`;
+  h += s.perModule.map(pm => `<b>Module ${pm.m}:</b> ${pm.correct}/${pm.total} (time used ${fmt(pm.time)})`).join("<br>");
+  h += `<br><b>Time on questions:</b> ${fmt(s.totalTime)}<br><b>Hints used:</b> ${s.hintsUsed} | <b>Correct without hints:</b> ${s.correctNoHint}<br><b>Score within time limit:</b> ${s.onTime}/${s.count} | <b>Answered after time:</b> ${s.lateCount}</p>`;
+  h += `<h3>Score by domain</h3>` + tbl(["Domain", "Correct", "%", "Avg time", "Hints"],
+    s.perDomain.map(d => tr([d.d, d.correct + "/" + d.total, d.pct + "%", fmt(d.avg), d.hints])));
+  h += `<h3>Mistakes &amp; unanswered (${mistakes.length})</h3>` + (mistakes.length ? tbl(["Q", "Domain", "Skill", "Student", "Correct", "Time", "Hints", "Timing"],
+    mistakes.map(r => tr(["M" + r.q.module + " Q" + r.q.number, r.q.domain, esc(r.q.skill),
+      r.status === "unanswered" ? res("unanswered") : `<font color="#c5221f"><b>${esc(r.answer)}</b></font>`,
+      esc(correctDisplay(r.q)), fmt(r.time), r.hints, timing(r)]))) : "<p>None — perfect score!</p>");
+  h += `<h3>Per-question table</h3>` + tbl(["Q", "Domain", "Type", "Result", "Time", "Hints", "Timing"],
+    s.rows.map(r => tr(["M" + r.q.module + " Q" + r.q.number, r.q.domain, r.q.type.toUpperCase(), res(r.status), fmt(r.time), r.hints, timing(r)])));
+  h += `</div>`;
+  return { text: t, html: h, stats: s, date };
+}
+
+function openSubmitReview() {
+  if (state.emailSent) { toast("This exam has already been submitted."); return; }
+  const un = QUESTIONS.filter(q => !hasAnswer(q));
+  const mk = QUESTIONS.filter(q => state.marked[q.id]);
+  const chips = (list) => list.length
+    ? `<div class="list-q">${list.map(q => `<button class="chip" data-go="${q.id}">M${q.module} Q${q.number}</button>`).join("")}</div>`
+    : `<p style="color:var(--green);font-weight:600">None</p>`;
+  openModal(head("Check Your Work") + `<div class="modal-body">
+    <p>Once you submit, your answers are locked and a report is sent to your teacher.</p>
+    <b>Unanswered questions (${un.length})</b>${chips(un)}
+    <b>Marked for review (${mk.length})</b>${chips(mk)}
+    <div id="sendStatus"></div></div>
+    <div class="modal-foot"><button class="tool-btn" data-close>Back to exam</button>
+    <button class="tool-btn primary" id="confirmSubmit">Confirm Submit</button></div>`);
+  $("modal").querySelectorAll("[data-go]").forEach(b => b.onclick = () => { const q = findQ(b.dataset.go); closeModal(); goTo(q.module, q.number - 1); });
+  $("confirmSubmit").onclick = sendReport;
+}
+
+async function sendReport() {
+  if (sending || state.emailSent) return;            // prevent double sending
+  const btn = $("confirmSubmit"), status = $("sendStatus");
+  sending = true;
+  if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+  if (status) status.innerHTML = `<div class="msg info">Sending your report…</div>`;
+
+  stopAllTimers();
+  state.submitted = true; state.submittedAt = state.submittedAt || new Date().toISOString();
+  saveState(); render();
+
+  const rep = buildReport();
+  const sizeOf = (o) => new Blob([JSON.stringify(o)]).size;
+  const params = {
+    to_email: RECIPIENT_EMAIL,
+    student_name: state.studentName,
+    submit_date: rep.date,
+    score: rep.stats.total + "/" + rep.stats.count,
+    total_time: fmt(rep.stats.totalTime),
+    report: rep.text,
+    report_html: rep.html
+  };
+  // EmailJS limit is 50 KB: trim the plain-text copy first if needed
+  if (sizeOf(params) > 48000) params.report = rep.text.split("\nPER-QUESTION TABLE")[0] + "\n(Per-question table: see HTML version.)";
+  if (sizeOf(params) > 48000) params.report = "See the HTML report.";
+  try {
+    if (!window.emailjs) throw new Error("EmailJS could not be loaded. Check your internet connection.");
+    await emailjs.send(EMAILJS_CONFIG.serviceId, EMAILJS_CONFIG.templateId, params);
+    state.emailSent = true; saveState(); render();
+    if (status) status.innerHTML = `<div class="msg ok">✓ Your exam was submitted and the report was sent successfully.</div>`;
+    if (btn) { btn.textContent = "Submitted ✓"; }
+    const foot = $("modal").querySelector(".modal-foot");
+    if (foot) foot.innerHTML = `<button class="tool-btn primary" data-close>Close</button>`, foot.querySelector("[data-close]").onclick = closeModal;
+  } catch (err) {
+    const reason = (err && (err.text || err.message)) || "Unknown error";
+    if (status) status.innerHTML = `<div class="msg err">✗ The report could not be sent: ${esc(reason)}. Your answers are saved.
+      <div style="margin-top:8px"><button class="small-btn" id="retryBtn">Retry</button></div></div>`;
+    if (btn) { btn.disabled = false; btn.textContent = "Confirm Submit"; }
+    const r = $("retryBtn"); if (r) r.onclick = sendReport;
+  } finally {
+    sending = false;
+  }
+}
+
+/* =========================================================
+   14. INIT
+   ========================================================= */
+function init() {
+  try { if (window.emailjs) emailjs.init({ publicKey: EMAILJS_CONFIG.publicKey }); } catch (e) {}
+
+  document.querySelectorAll(".module-tabs .tab").forEach(b => b.onclick = () => { const m = Number(b.dataset.module); goTo(m, state.currentIndex[m]); });
+  $("hideTimerBtn").onclick = () => { state.timerHidden = !state.timerHidden; saveState(); renderTop(); tick(); };
+  $("freezeBtn").onclick = toggleFreeze;
+  $("directionsBtn").onclick = openDirections;
+  $("navBtn").onclick = openNavigator;
+  $("nextBtn").onclick = next;
+  $("backBtn").onclick = back;
+  $("resetBtn").onclick = resetExam;
+  $("correctBtn").onclick = correctExam;
+  $("submitBtn").onclick = openSubmitReview;
+  $("overlay").onclick = (e) => { if (e.target.id === "overlay" && $("overlay").dataset.dismiss === "1") closeModal(); };
+  document.addEventListener("keydown", (e) => {
+    const modalOpen = $("overlay").classList.contains("open");
+    if (e.key === "Escape" && modalOpen && $("overlay").dataset.dismiss === "1") closeModal();
+    // T toggles the question timer
+    if (!modalOpen && (e.key === "t" || e.key === "T") && !e.ctrlKey && !e.metaKey && !e.altKey && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) {
+      const b = $("timerBtn"); if (b && !b.disabled) { e.preventDefault(); b.click(); }
+    }
+    // Arrow keys move between questions in review mode
+    if (!modalOpen && state.corrected && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) {
+      if (e.key === "ArrowRight") { e.preventDefault(); next(); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); back(); }
+    }
+  });
+
+  // Persist running timers when leaving (timestamps already make them refresh-safe)
+  window.addEventListener("beforeunload", saveState);
+
+  if (state.studentName) startModule(state.currentModule);
+  saveState();
+  render();
+  if (!state.unlocked) openPasswordModal();
+  else if (!state.studentName) openNameModal();
+  else notifyStart();
+  setInterval(tick, 250);
+}
+
+// KaTeX scripts are deferred; wait for them so math renders on first paint.
+if (document.readyState === "complete") init();
+else window.addEventListener("load", init);
+</script>
+</body>
+</html>
